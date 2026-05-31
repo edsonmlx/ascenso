@@ -1,0 +1,2162 @@
+[
+  {
+    "question": "¿Qué puntaje de mérito específico otorga el Escalafón por poseer el título de 'Médico, Abogado o Ingeniero' si el profesional ejerce la docencia?",
+    "options": [
+      "5 puntos por cada título",
+      "10 puntos por cada título del mismo nivel universitario",
+      "20 puntos como máximo acumulable por estudios superiores"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Cuál es el beneficio exacto de antigüedad para un maestro titular o interino (no oriundo) que presta 4 años de servicio en zonas fronterizas?",
+    "options": [
+      "Se le computan 8 años de antigüedad para jubilación",
+      "Tiene derecho al cómputo de 6 años de antigüedad para todos los efectos",
+      "Asciende automáticamente a la segunda categoría sin examen"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "Según el Artículo 25 del DS 4688, ¿cuántos puntos de diferencia existen entre el puntaje otorgado a un 'Normalista Rural' y a un 'Normalista de Primaria y Secundaria'?",
+    "options": [
+      "5 puntos de diferencia",
+      "10 puntos de diferencia (10 vs 20 puntos)",
+      "No hay diferencia, ambos reciben 15 puntos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué puntaje se asigna en la sección de deméritos por un trato indebido que provoque una deserción escolar superior al 20%?",
+    "options": [
+      "1 a 5 puntos de demérito",
+      "1 a 10 puntos de demérito",
+      "1 a 20 puntos de demérito por abandono de funciones"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Cuántos puntos otorga el rango de 'Director Nacional de Educación' en la calificación de méritos generales?",
+    "options": [
+      "6 puntos",
+      "8 puntos",
+      "10 puntos"
+    ],
+    "answer": 2,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué requisito de méritos y años de servicio se exige específicamente para postular al cargo de 'Inspector de Distrito'?",
+    "options": [
+      "5 años de servicio y 100 puntos",
+      "No menos de 8 años de servicio ni menos de 120 puntos de méritos",
+      "10 años de servicio y 150 puntos de méritos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué puntaje se asigna por 'Alfabetización voluntaria y no remunerada' por cada grupo de 10 sujetos?",
+    "options": [
+      "2 puntos por grupo hasta un máximo de 10",
+      "5 puntos por cada 10 sujetos, hasta un máximo de 20 puntos",
+      "1 punto por cada alfabetizado sin límite de puntaje"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿A qué rango corresponde el nivel 'f' en la escala jerárquica administrativa del servicio de educación?",
+    "options": [
+      "Oficial Mayor del Ministerio",
+      "Secretarios, Inspectores, Regentes y Habilitados de Institutos y Colegios",
+      "Dactilógrafos y auxiliares de oficina"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Cuántos años de servicio requiere un maestro interino o titular para alcanzar la 2da Categoría (75% de bonificación) mediante el cómputo de antigüedad?",
+    "options": [
+      "15 años",
+      "20 años cumplidos",
+      "25 años cumplidos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Bajo qué condición técnica un profesor de secundaria de 'Tercera Categoría' puede acumular horas?",
+    "options": [
+      "Hasta 10 horas semanales",
+      "Hasta 8 horas semanales",
+      "Hasta 6 horas semanales"
+    ],
+    "answer": 2,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué plazo perentorio establece el Artículo 24 para la remisión de una denuncia al Tribunal Departamental una vez recibida por la autoridad?",
+    "options": [
+      "24 horas hábiles",
+      "Dentro de las 48 horas de recibida",
+      "72 horas calendario"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cuál es el término legal exacto para interponer un recurso de apelación de alzada tras un fallo de primera instancia?",
+    "options": [
+      "24 horas después de la notificación",
+      "48 horas incluyendo la fundamentación",
+      "3 días, incluyendo obligatoriamente la exposición de agravios"
+    ],
+    "answer": 2,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Bajo qué circunstancia específica el Artículo 6 permite la suspensión inmediata del cargo antes de probarse la culpabilidad?",
+    "options": [
+      "En cualquier caso de falta grave que involucre fondos económicos",
+      "Únicamente en los casos de faltas muy graves tipificados en el inciso 'a' del artículo 11",
+      "Cuando la denuncia es presentada por el Ministerio Público en materia penal"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cómo se define jurídicamente una sanción disciplinaria impuesta sin el cumplimiento de las normas procesales del reglamento?",
+    "options": [
+      "Como sanción nula de pleno derecho",
+      "Se tendrá por inexistente según el Artículo 14",
+      "Debe ser convalidada por una Resolución Ministerial posterior"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Quién tiene la potestad legal de designar al Fiscal Promotor del Tribunal Nacional?",
+    "options": [
+      "El Director General de Educación",
+      "El Ministro de Educación y Cultura en corresponsabilidad con la Confederación de Trabajadores",
+      "El Consejo Nacional de Disciplina tras terna aprobada"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué tipo de falta es la 'inexistencia o alteración de comprobantes de gastos con fondos del establecimiento'?",
+    "options": [
+      "Falta leve por descuido administrativo",
+      "Falta grave por malversación de fondos",
+      "Falta muy grave según el inciso 'c' del Artículo 11"
+    ],
+    "answer": 2,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cuál es el periodo máximo de suspensión de funciones sin goce de haber establecido para las faltas graves?",
+    "options": [
+      "De 10 a 30 días",
+      "De 15 a 60 días",
+      "Hasta 90 días calendario"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿En qué plazo debe el Tribunal de Apelación confirmar o revocar el fallo tras recibir la apelación?",
+    "options": [
+      "5 días hábiles",
+      "10 días calendario",
+      "En el término de 15 días"
+    ],
+    "answer": 2,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué falta se tipifica por la 'subalternización de las instancias administrativas a intereses político-partidarios'?",
+    "options": [
+      "Falta leve por indisciplina",
+      "Falta grave por usurpación de funciones",
+      "Falta muy grave según el inciso 'll' del Artículo 11"
+    ],
+    "answer": 2,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿A quién corresponde sancionar directamente las 'faltas leves' en el magisterio?",
+    "options": [
+      "Al Tribunal Disciplinario Departamental",
+      "A la autoridad inmediata superior",
+      "Al Consejo Técnico de la Unidad Educativa"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cuál es el ratio técnico de atención (estudiantes por ítem completo) establecido para el área de 'Discapacidad Visual'?",
+    "options": [
+      "Más de 10 estudiantes",
+      "Más de 5 estudiantes por ítem completo",
+      "Exactamente 8 estudiantes para garantizar el uso del Braille"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Qué carga horaria individualizada promedio mensual corresponde a un estudiante con 'Discapacidad Auditiva' en la modalidad indirecta?",
+    "options": [
+      "4 horas mensuales",
+      "8 horas mensuales promedio",
+      "12 horas mensuales promedio"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Cuál es el límite de diferencia de edad permitido para inscribir a un estudiante con discapacidad intelectual en Primaria Regular?",
+    "options": [
+      "12 meses respecto a la edad normativa",
+      "Hasta 24 meses, previa presentación del informe de evaluación multidisciplinaria",
+      "No hay límite de edad siempre que tenga carnet de discapacidad"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿De quién dependen administrativamente los maestros de apoyo de la Modalidad Indirecta en los Subsistemas Regular y Alternativa?",
+    "options": [
+      "De la Dirección Distrital de Educación",
+      "Directamente del Centro de Educación Especial (CEE)",
+      "De la Unidad Educativa inclusiva donde prestan el servicio"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Qué énfasis de atención educativa se aplica para estudiantes de 4to a 6to de primaria con dificultades en el aprendizaje?",
+    "options": [
+      "Sentido preventivo inicial",
+      "Sentido reeducativo",
+      "Sentido de aceleración curricular"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Qué documento es definido como decisivo para proyectar el recorrido educativo más pertinente de un estudiante con discapacidad intelectual?",
+    "options": [
+      "El RUDE técnico de discapacidad",
+      "El Informe de Evaluación Integral realizado por Equipos Multidisciplinarios",
+      "La solicitud de matriculación de los padres ante la DDE"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Cuál es la relación maestro de apoyo/estudiante para el área de 'Dificultades Específicas en el Aprendizaje'?",
+    "options": [
+      "Más de 15 estudiantes",
+      "Más de 20 estudiantes por ítem completo",
+      "Entre 10 y 15 estudiantes dependiendo del grado"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Qué carga horaria individualizada promedio mensual recibe un estudiante con 'Discapacidad Intelectual'?",
+    "options": [
+      "2 horas mensuales",
+      "4 horas mensuales promedio",
+      "6 horas mensuales"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Qué es la 'Trayectoria Educativa' según el Artículo 4 del reglamento de inclusión?",
+    "options": [
+      "Un examen de nivelación psicopedagógica",
+      "El historial secuencial, cronológico e individual del recorrido educativo registrado en un Archivo Personal",
+      "El plan de estudios adaptado por el maestro de aula"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Bajo qué presupuesto se encuentran los maestros de apoyo en el Subsistema de Educación Superior?",
+    "options": [
+      "Tesoro General de la Nación (TGN)",
+      "Bajo el techo presupuestario de la planilla de las Instituciones de Educación Superior correspondientes",
+      "Presupuesto del Viceministerio de Educación Alternativa y Especial"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "En la Ruta 2 (Violencia Sexual), ¿cuál es el plazo perentorio para que los abogados defensores formalicen la querella tras la denuncia?",
+    "options": [
+      "24 horas hábiles",
+      "A las siguientes 72 horas de realizada la denuncia",
+      "5 días calendario tras conocer el hecho"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Protocolo y Registro de Rótulos RM 0864/2019"
+  },
+  {
+    "question": "¿Qué implica legalmente el rótulo de 'Observado Preventivo - Medida Cautelar' en el RDA de un docente?",
+    "options": [
+      "Suspensión temporal de 30 días con goce de haberes",
+      "Suspensión ordenada por mandato legal que impide realizar cualquier trámite administrativo o ascenso",
+      "Traslado inmediato a funciones administrativas sin contacto con alumnos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Protocolo y Registro de Rótulos RM 0864/2019"
+  },
+  {
+    "question": "¿Bajo qué condición un rótulo 'Observado Preventivo' impide el ascenso de categoría pero permite otros trámites?",
+    "options": [
+      "Cuando existe sentencia condenatoria en primera instancia",
+      "Cuando existe un Auto Inicial de Proceso Administrativo o Sentencia emitida por el JPNA",
+      "Solo si la denuncia es por falta leve reincidente"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Protocolo y Registro de Rótulos RM 0864/2019"
+  },
+  {
+    "question": "¿Cuál es el plazo máximo para denunciar un hecho de violencia sexual ante la autoridad competente (DNA/Ministerio Público)?",
+    "options": [
+      "12 horas desde la detección del hecho",
+      "Máximo veinticuatro (24) horas de conocido el hecho",
+      "48 horas hábiles previa elaboración del informe técnico"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Protocolo y Registro de Rótulos RM 0864/2019"
+  },
+  {
+    "question": "¿Qué informe debe presentar obligatoriamente el abogado defensor de la DDE a la Unidad de Gestión Jurídica cada mes?",
+    "options": [
+      "Un resumen verbal de los casos en curso",
+      "Un informe detallado y documentado sobre cada proceso penal el día 30 de cada mes",
+      "Un reporte trimestral de sentencias ejecutoriadas"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Protocolo y Registro de Rótulos RM 0864/2019"
+  },
+  {
+    "question": "¿Qué medida de seguridad establece el D.S. 1320 ante una imputación formal por delitos de agresión sexual?",
+    "options": [
+      "Cambio de unidad educativa de forma preventiva",
+      "Suspensión de funciones sin goce de haberes mientras dure el proceso penal",
+      "Amonestación escrita y supervisión constante por la dirección"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "DS 1320 - Violencia Sexual"
+  },
+  {
+    "question": "¿Quién es la autoridad encargada de registrar y actualizar diariamente los procesos judiciales y administrativos en el SEP?",
+    "options": [
+      "El Director Distrital de Educación",
+      "El Jefe de la Unidad Jurídica de la DDE",
+      "El Secretario-Actuario del Tribunal Disciplinario"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Protocolo y Registro de Rótulos RM 0864/2019"
+  },
+  {
+    "question": "¿Qué derecho otorga la Sentencia Constitucional 0206/2014 en casos de violencia sexual?",
+    "options": [
+      "Derecho a la inamovilidad laboral del padre de la víctima",
+      "Autorización para la interrupción del embarazo en cualquier centro médico sin necesidad de proceso judicial",
+      "Gratuidad en el cambio de identidad de la víctima"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Sentencia Constitucional 0206/2014"
+  },
+  {
+    "question": "¿Qué constituye el rótulo 'Observado Definitivo' en el historial de un docente?",
+    "options": [
+      "Una suspensión de funciones por 2 años",
+      "El retiro definitivo de la maestra, maestro o personal administrativo de la Educación Pública",
+      "La inhabilitación para cargos jerárquicos de forma permanente"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Protocolo y Registro de Rótulos RM 0864/2019"
+  },
+  {
+    "question": "¿En qué plazo debe la Dirección General de Asuntos Jurídicos emitir el informe jurídico sobre un rótulo observado?",
+    "options": [
+      "24 horas",
+      "72 horas",
+      "Máximo 5 días si procede el análisis de la documentación"
+    ],
+    "answer": 2,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Protocolo y Registro de Rótulos RM 0864/2019"
+  },
+  {
+    "question": "¿A partir de qué año se establece por ley la vigencia de la Renta Solidaria para personas con discapacidad grave y muy grave?",
+    "options": [
+      "2012",
+      "A partir del año 2013",
+      "2015"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Quiénes están expresamente excluidos de percibir la Renta Solidaria según el Artículo 28 de la Ley 223?",
+    "options": [
+      "Solo las personas con discapacidad física leve",
+      "Personas con discapacidad visual y quienes desempeñen funciones en el sector público",
+      "Extranjeros con residencia menor a 10 años"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Cuál es la composición del Directorio del CONALPEDIS respecto a la representación de la sociedad civil?",
+    "options": [
+      "Cinco delegados de cada departamento",
+      "Nueve representantes de la Confederación Boliviana de Personas con Discapacidad (COBOPDI)",
+      "Tres representantes por cada tipo de discapacidad reconocida"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Bajo qué tuición ministerial se encuentra legalmente el CONALPEDIS?",
+    "options": [
+      "Ministerio de Salud y Deportes",
+      "Ministerio de Justicia",
+      "Ministerio de la Presidencia"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Qué beneficio garantiza el Artículo 31 respecto a los títulos en provisión nacional para personas con discapacidad?",
+    "options": [
+      "Descuento del 50% en el trámite",
+      "Extensión de manera gratuita por parte de todas las Universidades Públicas y Privadas",
+      "Entrega inmediata sin necesidad de tesis"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Cómo se define el Grado de Discapacidad 'Grave' en la normativa?",
+    "options": [
+      "Imposibilidad de realizar cualquier actividad de la vida diaria",
+      "Disminución importante para realizar la mayoría de las actividades, requiriendo asistencia para algunas",
+      "Disminución importante pero siendo independiente en el autocuidado"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Qué derecho garantiza el Artículo 34 respecto a la inamovilidad laboral de los familiares?",
+    "options": [
+      "Solo a los padres de hijos con discapacidad física",
+      "A cónyuges, padres, madres y/o tutores de hijos con discapacidad, siempre que cumplan la normativa",
+      "Únicamente si la persona con discapacidad es mayor de edad"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Qué beneficio otorga el Artículo 40 respecto a la libreta de servicio militar?",
+    "options": [
+      "Exención del servicio pero pago de impuestos militares",
+      "Gratuidad total del trámite de la libreta de servicio militar",
+      "Entrega de libreta de honor solo para discapacidad muy grave"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Quién designa legalmente al Director Ejecutivo del CONALPEDIS?",
+    "options": [
+      "El Ministro de Justicia por terna de COBOPDI",
+      "El Órgano Ejecutivo",
+      "El Directorio del CONALPEDIS por mayoría de votos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Cuál es el número de la línea gratuita de apoyo psico-emocional 'Familia Segura' mencionada en la guía?",
+    "options": [
+      "800-10-11-12",
+      "800-11-30-40",
+      "800-12-13-14"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Guía de Violencia Intrafamiliar"
+  },
+  {
+    "question": "¿Qué se considera 'Riesgo Alto' por omisión según la valoración técnica de la guía?",
+    "options": [
+      "Descuidos que no afectan significativamente el crecimiento",
+      "Omisiones intensas y frecuentes que determinan un severo daño en el crecimiento o salud",
+      "Falta ocasional de higiene o alimentación"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Guía de Violencia Intrafamiliar"
+  },
+  {
+    "question": "¿Cuál es una señal conductual de violencia específica en la adolescencia según la Tabla 2 de la guía?",
+    "options": [
+      "Conductas regresivas como chuparse el dedo",
+      "Revivir el hecho traumático como si estuviera sucediendo otra vez (pensamientos circulares)",
+      "Llanto reiterado sin causa aparente"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Guía de Violencia Intrafamiliar"
+  },
+  {
+    "question": "¿Qué factor de riesgo individual en el niño aumenta la probabilidad de sufrir violencia según la Tabla 3?",
+    "options": [
+      "Poseer un alto coeficiente intelectual",
+      "Nacer de un embarazo no deseado o con rasgos de hiperactividad",
+      "Ser el hijo único de la familia"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Guía de Violencia Intrafamiliar"
+  },
+  {
+    "question": "¿Qué es la 'Somatización' como señal de alerta en el ámbito educativo?",
+    "options": [
+      "Un golpe físico visible en extremidades",
+      "Presencia de síntomas físicos (dolores de cabeza, mareos) sin explicación médica y de origen psicológico",
+      "La imitación de conductas violentas observadas en casa"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Guía de Violencia Intrafamiliar"
+  },
+  {
+    "question": "¿Cuántos puntos otorga el Escalafón por el título de 'Normalista de Kindergarten, Educación Física o Música'?",
+    "options": [
+      "10 puntos",
+      "15 puntos",
+      "20 puntos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué puntaje se asigna por poseer el título de 'Bachiller' en la ficha de calificación del escalafón?",
+    "options": [
+      "2 puntos",
+      "5 puntos",
+      "10 puntos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Cuál es el demérito por 'Indisciplina reiterada y manifiesta' en el Escalafón?",
+    "options": [
+      "1 a 5 puntos",
+      "1 a 10 puntos",
+      "Descenso de categoría inmediato"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿A cuántos años de servicio asciende un maestro normalista a la 'Primera Categoría' mediante examen voluntario?",
+    "options": [
+      "12 años",
+      "16 años y examen aprobado",
+      "20 años de servicio"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué autoridad preside el Tribunal Disciplinario Departamental?",
+    "options": [
+      "El Director Distrital",
+      "Un Presidente designado por el Director Departamental (Urbano o Rural)",
+      "El Jefe de la Unidad Jurídica de la DDE"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿En qué tiempo deben ejecutarse los fallos disciplinarios tras recibir la Resolución Ministerial?",
+    "options": [
+      "Inmediatamente",
+      "Dentro de tres días de la recepción",
+      "72 horas hábiles"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cuál es el término para remitir obrados para la revisión o apelación ante el Tribunal Nacional?",
+    "options": [
+      "24 horas",
+      "48 horas después del término de apelación",
+      "3 días hábiles"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué falta se tipifica por la 'venta de pruebas de exámenes y cobros por inscripción'?",
+    "options": [
+      "Falta grave por exacciones",
+      "Falta muy grave según el inciso 'd' del Artículo 11",
+      "Delito penal de estafa"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cuántos puntos otorga el rango de 'Director General y Oficial Mayor de Educación' en méritos generales?",
+    "options": [
+      "8 puntos",
+      "10 puntos",
+      "15 puntos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué puntaje se asigna por 'Libros editados o inéditos' en la ficha de calificación?",
+    "options": [
+      "5 puntos por libro",
+      "De 1 a 2 puntos por cada uno, hasta un máximo de 20",
+      "10 puntos fijos sin importar la cantidad"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Bajo qué categoría los maestros de primaria pueden acumular un segundo cargo docente?",
+    "options": [
+      "Solo en la primera categoría",
+      "Desde la tercera categoría, únicamente en nocturnas o alfabetización",
+      "En cualquier categoría si es en zona fronteriza"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Cuál es el plazo máximo de cesantía con goce del 100% de haber para un maestro sin culpabilidad?",
+    "options": [
+      "30 días",
+      "60 días",
+      "Un máximo de 90 días"
+    ],
+    "answer": 2,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué edad marca el retiro obligatorio por jubilación según el Artículo 75 del Escalafón?",
+    "options": [
+      "55 años",
+      "60 años de edad",
+      "65 años"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué falta comete quien utiliza a los alumnos en servicios domésticos o particulares?",
+    "options": [
+      "Falta grave",
+      "Falta leve según el inciso 'h' del Artículo 9",
+      "Falta muy grave por explotación infantil"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cuál es el ratio técnico de atención para el área de 'Talento Extraordinario'?",
+    "options": [
+      "Más de 10 estudiantes",
+      "Más de 15 estudiantes por ítem completo",
+      "No tiene ratio definido por ser atención personalizada"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Qué carga horaria individualizada recibe un estudiante con 'Dificultades Específicas en el Aprendizaje'?",
+    "options": [
+      "2 horas mensuales",
+      "4 horas mensuales promedio",
+      "8 horas mensuales"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿En qué grados se aplica el apoyo con sentido 'preventivo' para dificultades de aprendizaje?",
+    "options": [
+      "1ro, 2do y 3ro de primaria Comunitaria Vocacional",
+      "Solo en el nivel inicial",
+      "De 1ro a 6to de primaria"
+    ],
+    "answer": 0,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Quién es responsable de detectar señales de alerta de Talento Extraordinario en Educación Regular?",
+    "options": [
+      "El psicólogo del Centro de Educación Especial",
+      "Maestras y maestros de aula mediante la Comisión Técnica Pedagógica",
+      "La Dirección Distrital tras reporte de padres"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Cuál es el objetivo específico de la interpretación de LSB en aula según el reglamento de inclusión?",
+    "options": [
+      "Traducir palabra por palabra lo que dice el maestro",
+      "Evitar la 'traducción literal' o español señado buscando claridad y precisión",
+      "Enseñar español a los estudiantes sordos durante la clase"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Qué dependencia administrativa tienen los maestros de apoyo que trabajan en unidades privadas?",
+    "options": [
+      "Dependen del Centro de Educación Especial fiscal más cercano",
+      "Están a cargo y bajo responsabilidad de la propia institución educativa privada",
+      "Dependen directamente de la Dirección Departamental"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Qué sanción penal establece el Código Penal para el 'Acoso Sexual' cometido por un servidor público?",
+    "options": [
+      "4 a 8 años fijos",
+      "Será destituido de su cargo y la pena será agravada en un tercio",
+      "10 años de presidio sin derecho a indulto"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Código Penal Boliviano"
+  },
+  {
+    "question": "¿Cuál es la pena máxima por el delito de 'Estupro' (víctima 14-17 años)?",
+    "options": [
+      "3 años",
+      "6 años de privación de libertad",
+      "10 años"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Código Penal Boliviano"
+  },
+  {
+    "question": "¿Qué agravante de pena existe para el delito de 'Pornografía' si la víctima es niña, niño o adolescente?",
+    "options": [
+      "Se duplica la pena base",
+      "La pena privativa de libertad se agrava en un tercio",
+      "5 años adicionales de presidio"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Código Penal Boliviano"
+  },
+  {
+    "question": "¿A partir de qué edad se tipifica el 'Infanticidio' según las disposiciones adicionales de la Ley 548?",
+    "options": [
+      "Desde el nacimiento hasta los 5 años",
+      "Desde el nacimiento hasta los doce (12) años",
+      "Solo durante el primer año de vida"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Ley 548 - Código Niña Niño Adolescente"
+  },
+  {
+    "question": "¿Qué principio establece la preeminencia de los derechos de la niñez en cualquier circunstancia?",
+    "options": [
+      "Interés superior del niño",
+      "Prioridad absoluta y atención preferente",
+      "Corresponsabilidad comunitaria"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "baja",
+    "fuente": "Ley 548 - Código Niña Niño Adolescente"
+  },
+  {
+    "question": "¿Qué constituye una 'Contrarreferencia' en el sistema de registro de violencia?",
+    "options": [
+      "La apelación del agresor ante el tribunal",
+      "La respuesta de la instancia receptora (DNA, SLIM) sobre las acciones y recomendaciones tomadas",
+      "El informe que el maestro entrega a los padres"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "¿Cuál es el número de representantes del Órgano Ejecutivo en el Directorio del CONALPEDIS?",
+    "options": [
+      "Tres representantes",
+      "Cinco representantes",
+      "Nueve representantes designados por Resolución Ministerial"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Qué derecho garantiza el Artículo 36 de la Ley 223 respecto a las empresas de televisión?",
+    "options": [
+      "Emitir programas educativos gratuitos",
+      "Incluir interpretación a la LSB en programas de interés general y utilizar tecnología para sustituir información sonora",
+      "Subtitular el 100% de su programación"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Qué es la 'Discapacidad Múltiple' según el Artículo 5 de la Ley 223?",
+    "options": [
+      "Tener una discapacidad en más de dos miembros",
+      "Generada por múltiples deficiencias de carácter físico, visual, auditivo, intelectual o psíquica",
+      "Cuando una persona requiere más de tres tipos de medicamentos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Qué garantiza el Estado para el ingreso de personas con discapacidad a la Universidad?",
+    "options": [
+      "Ingreso libre complementado con adecuaciones curriculares y enseñanza de calidad",
+      "Pago del 100% de la beca comedor",
+      "Exención de presentar examen de grado"
+    ],
+    "answer": 0,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Cuántos puntos otorga el Escalafón por el título de 'Doctor en Pedagogía'?",
+    "options": [
+      "10 puntos",
+      "15 puntos",
+      "20 puntos"
+    ],
+    "answer": 2,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué puntaje se asigna por 'Premios y distinciones honoríficas en concursos científicos'?",
+    "options": [
+      "Hasta 5 puntos",
+      "Hasta 10 puntos",
+      "2 puntos por cada premio"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Cuál es el demérito por 'Uso de castigos corporales y vejaciones graves'?",
+    "options": [
+      "1 a 10 puntos",
+      "1 a 20 puntos de demérito",
+      "Retiro definitivo inmediato sin puntos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué plazo tiene la Comisión Distrital para verificar la procedencia de una apelación de méritos?",
+    "options": [
+      "24 horas",
+      "En el término de 3 días",
+      "5 días hábiles"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿A quién corresponde la tuición de revisar y actualizar el reglamento de educación inclusiva?",
+    "options": [
+      "Al Ministro de Educación personalmente",
+      "Al Ministerio de Educación a través del Viceministerio de Educación Alternativa y Especial",
+      "A la Comisión Nacional del Escalafón"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Qué puntaje se asigna por poseer el título de 'Técnico en administración escolar con postgrado'?",
+    "options": [
+      "10 puntos",
+      "15 puntos",
+      "20 puntos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Cuál es la puntuación por el cargo de 'Secretario General de la Dirección General' en méritos generales?",
+    "options": [
+      "6 puntos",
+      "8 puntos",
+      "10 puntos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué puntaje otorga la 'Asistencia a reuniones pedagógicas internacionales' (máximo)?",
+    "options": [
+      "5 puntos",
+      "10 puntos",
+      "20 puntos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Cuántos puntos de demérito se aplican por 'instigación inmoral a los alumnos'?",
+    "options": [
+      "5 a 10 puntos",
+      "1 a 15 puntos",
+      "Retiro definitivo"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿A qué rango jerárquico docente corresponden los 'Directores de Normales'?",
+    "options": [
+      "Rango b",
+      "Rango c",
+      "Rango d"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué porcentaje de bonificación recibe un docente de 4ta categoría?",
+    "options": [
+      "30%",
+      "45%",
+      "60%"
+    ],
+    "answer": 2,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Cuántos años de servicio requiere un maestro normalista para llegar a la 3ra categoría?",
+    "options": [
+      "12 años",
+      "15 años",
+      "18 años"
+    ],
+    "answer": 0,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué puntaje otorga el título de 'Normalista Rural' en la ficha de calificación?",
+    "options": [
+      "5 puntos",
+      "10 puntos",
+      "15 puntos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Cuál es el demérito por 'más del 30% de reprobados en el curso'?",
+    "options": [
+      "1 a 2 puntos",
+      "1 a 5 puntos",
+      "10 puntos fijos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Quiénes integran la Comisión Nacional del Escalafón (además del Jefe de Departamento)?",
+    "options": [
+      "El Jefe del Escalafón y un Delegado de la Federación Nacional de Maestros Urbanos",
+      "El Ministro de Educación y dos abogados",
+      "Tres directores departamentales"
+    ],
+    "answer": 0,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué puntaje se asigna por 'desempeño de cátedra en cursos nacionales' por cada curso?",
+    "options": [
+      "1 a 2 puntos, hasta un máximo de 10",
+      "5 puntos fijos",
+      "0.5 puntos por hora"
+    ],
+    "answer": 0,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Cuál es el rango administrativo para 'Auxiliares de oficina y niñeras'?",
+    "options": [
+      "Rango f",
+      "Rango g",
+      "Rango h"
+    ],
+    "answer": 2,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Cuántos puntos otorga el título de 'Maestro de Educación Especial'?",
+    "options": [
+      "5 puntos",
+      "10 puntos",
+      "15 puntos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Cuál es el beneficio para maestros que sirvieron en la Guerra del Chaco para jubilación?",
+    "options": [
+      "Un bono del 50%",
+      "Cómputo de doble tiempo de servicios",
+      "Jubilación a los 40 años"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué plazo tiene el normalista para recabar su título tras el egreso para no perder el ascenso?",
+    "options": [
+      "1 año",
+      "2 años",
+      "5 años"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Cuántas categorías de promoción existen para recompensar la antigüedad?",
+    "options": [
+      "Tres",
+      "Cinco",
+      "Diez"
+    ],
+    "answer": 2,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué puntaje se otorga por 'fundación y dirección de publicaciones de importancia'?",
+    "options": [
+      "Hasta 2 puntos",
+      "Hasta 5 puntos",
+      "10 puntos fijos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué categoría alcanza un titular/interino a los 20 años de servicio?",
+    "options": [
+      "3ra categoría",
+      "2da categoría",
+      "1ra categoría"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Cuál es el puntaje por 'Inscripción en el escalafón'?",
+    "options": [
+      "2 puntos",
+      "5 puntos",
+      "10 puntos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "baja",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué falta es el 'alquiler de locales escolares para fines particulares'?",
+    "options": [
+      "Falta leve",
+      "Falta grave",
+      "Falta muy grave"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué sucede si un director no rinde cuentas de dineros de kermesses?",
+    "options": [
+      "Se le amonesta por escrito",
+      "Es falta grave",
+      "Es falta muy grave"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cuál es el término legal para la citación del imputado?",
+    "options": [
+      "12 horas",
+      "24 horas",
+      "48 horas"
+    ],
+    "answer": 2,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Quién emite la Resolución Ministerial con calidad de cosa juzgada?",
+    "options": [
+      "El Tribunal Nacional directamente",
+      "El Ministerio de Educación tras el fallo del Tribunal Nacional",
+      "El Presidente de la República"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué falta es la 'ineficiente labor manifiesta en la gestión administrativa'?",
+    "options": [
+      "Falta leve",
+      "Falta grave",
+      "Falta muy grave"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cuántos días de suspensión corresponden a una falta grave (rango máximo)?",
+    "options": [
+      "30 días",
+      "60 días",
+      "90 días"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué falta es la 'obtención de renuncias en blanco'?",
+    "options": [
+      "Falta grave",
+      "Falta muy grave",
+      "Coacción administrativa"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cuál es el término para remitir obrados para apelación tras vencer el plazo de interposición?",
+    "options": [
+      "24 horas",
+      "48 horas",
+      "72 horas"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Bajo qué grado de parentesco procede la recusación de un miembro del tribunal?",
+    "options": [
+      "Segundo grado",
+      "Cuarto grado de consanguinidad",
+      "Sexto grado"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué falta es el 'descuido de alumnos en excursiones'?",
+    "options": [
+      "Falta leve",
+      "Falta grave",
+      "Falta muy grave"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cuál es el plazo para dictar el fallo tras el periodo probatorio?",
+    "options": [
+      "3 días",
+      "5 días",
+      "15 días"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué falta es el 'cobro de haberes sin prestación de servicios'?",
+    "options": [
+      "Falta grave",
+      "Falta muy grave",
+      "Estafa al Estado"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Dónde tiene su sede el Tribunal Disciplinario Nacional?",
+    "options": [
+      "En cada capital de departamento",
+      "En la ciudad de La Paz",
+      "En el Ministerio de Justicia"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "baja",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué sanción tiene el 'descuento de haber' por falta leve (rango)?",
+    "options": [
+      "1 a 3 días",
+      "1 a 5 días",
+      "10% del haber mensual"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué falta es la 'reincidencia voluntaria en faltas leves'?",
+    "options": [
+      "Falta leve agravada",
+      "Falta grave",
+      "Falta muy grave"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué falta es la 'organización de bandas delincuenciales'?",
+    "options": [
+      "Falta grave",
+      "Falta muy grave",
+      "Delito penal solamente"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué principio prohíbe distinguir o excluir por situación de discapacidad?",
+    "options": [
+      "Igualdad",
+      "No Discriminación",
+      "Inclusión"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "baja",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿A partir de qué grado de discapacidad hay gratuidad en certificados de matrimonio?",
+    "options": [
+      "Moderada",
+      "Grave y Muy Grave",
+      "Todos los grados"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Qué grado de discapacidad permite la independencia en el autocuidado?",
+    "options": [
+      "Leve solamente",
+      "Moderada",
+      "Grave"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Qué entidad fiscaliza a las instituciones privadas de atención a la discapacidad?",
+    "options": [
+      "Ministerio de Salud",
+      "CONALPEDIS",
+      "Ministerio de Justicia"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Quiénes están excluidos de la Renta Solidaria además de los que trabajan en el sector público?",
+    "options": [
+      "Personas con discapacidad auditiva",
+      "Personas con discapacidad visual",
+      "Personas con discapacidad física leve"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Cuántos representantes del Órgano Ejecutivo integran el Directorio del CONALPEDIS?",
+    "options": [
+      "Cinco",
+      "Nueve",
+      "Doce"
+    ],
+    "answer": 0,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Cómo se definen los 'Ajustes Razonables' en la Ley 223?",
+    "options": [
+      "Modificaciones necesarias que no impongan una carga desproporcionada",
+      "Descuentos obligatorios en servicios",
+      "Adaptaciones estructurales en todas las aulas"
+    ],
+    "answer": 0,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Qué grado de discapacidad requiere asistencia permanente de otra persona?",
+    "options": [
+      "Grave",
+      "Muy Grave",
+      "Múltiple"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Cuál es el primer espacio de inclusión según la Ley 223?",
+    "options": [
+      "La escuela",
+      "La familia",
+      "La comunidad"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "baja",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Qué gratuidad deben otorgar todas las universidades a personas con discapacidad?",
+    "options": [
+      "Matrícula anual",
+      "Diplomas académicos y títulos en provisión nacional",
+      "Comedor universitario"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Cuál es la carga horaria individualizada para un estudiante con Discapacidad Visual?",
+    "options": [
+      "8 horas mensuales",
+      "12 horas mensuales promedio",
+      "16 horas mensuales"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Cuál es la relación maestro/estudiante para el área de Talento Extraordinario?",
+    "options": [
+      "1 maestro por cada 10",
+      "Más de 15 estudiantes por ítem completo",
+      "20 estudiantes"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿De quién dependen los maestros de apoyo en Educación Regular/Alternativa?",
+    "options": [
+      "De la Dirección Distrital",
+      "Directamente del Centro de Educación Especial (CEE)",
+      "De la Unidad Educativa donde trabajan"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿En qué grados de primaria el apoyo tiene un sentido 'preventivo'?",
+    "options": [
+      "Nivel Inicial solamente",
+      "1ro, 2do y 3ro de Primaria",
+      "1ro a 6to de Primaria"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Cuál es la relación maestro/estudiante para Discapacidad Auditiva?",
+    "options": [
+      "Más de 2 estudiantes",
+      "Más de 4 estudiantes por ítem",
+      "8 estudiantes"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Quién es responsable de la dotación de mobiliario adecuado en educación inclusiva?",
+    "options": [
+      "Ministerio de Educación",
+      "Gobiernos Autónomos Municipales",
+      "Los padres de familia"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Qué carga horaria mensual corresponde a Discapacidad Auditiva?",
+    "options": [
+      "4 horas",
+      "8 horas mensuales promedio",
+      "12 horas"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Bajo qué presupuesto están los maestros de apoyo de Educación Superior?",
+    "options": [
+      "Tesoro General de la Nación",
+      "Bajo el techo presupuestario de la Institución de Educación Superior",
+      "Fondo de la DDE"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Cuál es el objetivo específico de la interpretación de LSB en aula (variante 2)?",
+    "options": [
+      "Eliminar barreras evitando la 'traducción literal' o español señado",
+      "Enseñar gramática castellana al sordo",
+      "Traducir palabra por palabra lo que dice el maestro"
+    ],
+    "answer": 0,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Quién detecta inicialmente las señales de alerta de Talento Extraordinario?",
+    "options": [
+      "Las maestras y maestros de aula de Educación Regular",
+      "El psicólogo del CEE",
+      "La junta escolar"
+    ],
+    "answer": 0,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Qué relación maestro/estudiante rige para Dificultades de Aprendizaje?",
+    "options": [
+      "15 estudiantes",
+      "Más de 20 estudiantes por ítem",
+      "30 estudiantes"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Qué plazo tiene el director para denunciar ante la DNA en caso de violencia?",
+    "options": [
+      "12 horas",
+      "Máximo 24 horas de conocido el hecho",
+      "48 horas con informe"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "¿En qué tiempo deben los abogados del Ministerio formalizar la querella?",
+    "options": [
+      "48 horas tras la denuncia",
+      "A las siguientes 72 horas",
+      "5 días hábiles"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Protocolo y Registro de Rótulos RM 0864/2019"
+  },
+  {
+    "question": "¿Qué implica el rótulo 'Observado Preventivo'?",
+    "options": [
+      "Suspensión de sueldo inmediata",
+      "Impide el ascenso de categoría pero permite trámites de RDA",
+      "Retiro definitivo del SEP"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Protocolo y Registro de Rótulos RM 0864/2019"
+  },
+  {
+    "question": "¿Cuál es la sanción por el delito de Infanticidio?",
+    "options": [
+      "20 años",
+      "30 años de presidio sin derecho a indulto",
+      "25 a 30 años"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Ley 548 - Código Niña Niño Adolescente"
+  },
+  {
+    "question": "¿Qué rótulo en el RDA determina el retiro definitivo?",
+    "options": [
+      "Observado Preventivo",
+      "Observado Definitivo",
+      "Observado - Medida Cautelar"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Protocolo y Registro de Rótulos RM 0864/2019"
+  },
+  {
+    "question": "¿Qué es la 'Somatización' según la guía de violencia intrafamiliar (variante 2)?",
+    "options": [
+      "Síntomas físicos sin explicación médica y origen psicológico",
+      "Un golpe que no duele",
+      "Fingir una lesión para no ir a clases"
+    ],
+    "answer": 0,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Guía de Violencia Intrafamiliar"
+  },
+  {
+    "question": "¿A partir de qué edad se tipifica el Infanticidio?",
+    "options": [
+      "Desde el nacimiento hasta los 12 años",
+      "Hasta los 5 años",
+      "Hasta los 18 años"
+    ],
+    "answer": 0,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Ley 548 - Código Niña Niño Adolescente"
+  },
+  {
+    "question": "¿Qué derecho garantiza la Sentencia Constitucional 0206/2014?",
+    "options": [
+      "Interrupción del embarazo en casos de violencia sexual sin orden judicial",
+      "Educación gratuita para víctimas",
+      "Cambio de nombre inmediato"
+    ],
+    "answer": 0,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Sentencia Constitucional 0206/2014"
+  },
+  {
+    "question": "¿Cuántos puntos de mérito se exigen para ser Inspector de Distrito?",
+    "options": [
+      "100 puntos",
+      "No menos de 120 puntos",
+      "150 puntos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué falta es la 'participación en compra-venta de útiles con librerías'?",
+    "options": [
+      "Falta leve",
+      "Falta grave",
+      "Falta muy grave"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cuál es el tiempo de servicio para ser Director General de Educación?",
+    "options": [
+      "10 años",
+      "No menos de 15 años",
+      "20 años"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué puntaje se asigna por 'Libros editados o inéditos' (máximo)?",
+    "options": [
+      "10 puntos",
+      "20 puntos",
+      "30 puntos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿A cuántos años asciende un interino/titular a la 3ra categoría?",
+    "options": [
+      "10 años",
+      "15 años",
+      "18 años"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Cuál es el demérito por 'abandono de funciones' (máximo)?",
+    "options": [
+      "10 puntos",
+      "20 puntos",
+      "Suspensión definitiva"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué falta es la 'venta de pruebas de exámenes' (variante 2)?",
+    "options": [
+      "Falta grave",
+      "Falta muy grave",
+      "Delito de estafa"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué puntaje otorga el rango de 'Jefe de Distrito Escolar' en méritos?",
+    "options": [
+      "4 puntos",
+      "6 puntos",
+      "8 puntos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Cuál es el plazo para resolver una apelación de méritos por la Distrital?",
+    "options": [
+      "24 horas",
+      "En el término de 3 días",
+      "5 días"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué falta es el 'uso indebido de títulos o sellos oficiales'?",
+    "options": [
+      "Falta leve",
+      "Falta grave",
+      "Falta muy grave"
+    ],
+    "answer": 2,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cuántos puntos otorga el título de 'Bachiller' para el maestro (variante 2)?",
+    "options": [
+      "2 puntos",
+      "5 puntos",
+      "10 puntos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "baja",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué falta es la 'usurpación de funciones'?",
+    "options": [
+      "Falta leve",
+      "Falta grave",
+      "Falta muy grave"
+    ],
+    "answer": 2,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cuál es el puntaje máximo por 'Méritos Generales' en la ficha?",
+    "options": [
+      "50 puntos",
+      "100 puntos",
+      "No tiene límite"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué puntaje se asigna por 'Inscripción en el Escalafón' (variante 2)?",
+    "options": [
+      "1 punto",
+      "5 puntos",
+      "10 puntos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "baja",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Cuántos puntos otorga el título de 'Normalista de Primaria y Secundaria'?",
+    "options": [
+      "10 puntos",
+      "20 puntos",
+      "30 puntos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué bono porcentual sobre el haber básico corresponde a la 3ª Categoría?",
+    "options": [
+      "45%",
+      "60%",
+      "75%"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Cuántos puntos se otorgan por el rango de 'Director Nacional' en funciones jerárquicas?",
+    "options": [
+      "4 puntos",
+      "6 puntos",
+      "8 puntos"
+    ],
+    "answer": 2,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué sucede con un maestro interino que no rinde su prueba de idoneidad después de 6 años?",
+    "options": [
+      "Se le perdona por una única vez",
+      "Queda inhabilitado para el ejercicio de la docencia",
+      "Se le baja de categoría automáticamente"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué documento acredita el tiempo de servicios en la educación fiscal?",
+    "options": [
+      "Una carta del sindicato de maestros",
+      "Certificados expedidos por la Contraloría u otras oficinas pagadoras",
+      "El testimonio verbal de dos colegas con más de 20 años"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué puntaje se otorga por el desempeño de cátedra en cursos nacionales de especialización (máximo)?",
+    "options": [
+      "5 puntos por curso",
+      "1 a 2 puntos por curso hasta un máximo de 10",
+      "20 puntos por cada año"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Cuál es el beneficio para maestros normalistas que sirven 2 años en zonas fronterizas (siendo foráneos)?",
+    "options": [
+      "Reciben el doble de sueldo",
+      "Tienen derecho al cómputo de 4 años de antigüedad para jubilación y méritos",
+      "Ascienden de categoría inmediatamente sin examen"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué sanción tiene el delito de 'Violación' (general) según el Código Penal boliviano?",
+    "options": [
+      "5 a 10 años",
+      "15 a 20 años de privación de libertad",
+      "20 a 25 años fijos"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Código Penal Boliviano"
+  },
+  {
+    "question": "¿En qué consiste el 'Riesgo Bajo' por maltrato psicológico en el hogar?",
+    "options": [
+      "Insultos habituales que producen daño notorio",
+      "Insultos o control excesivo aislados que afectan solo algunos ámbitos (emocional, desarrollo o social)",
+      "Amenazas de muerte ocasionales"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Guía de Violencia Intrafamiliar"
+  },
+  {
+    "question": "¿Qué debe evitarse absolutamente durante un relato de violencia sexual según el protocolo?",
+    "options": [
+      "Escuchar activamente",
+      "Realizar preguntas adicionales a la víctima o interrogarla para elaborar el informe",
+      "Notificar a la Defensoría"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "¿Cuál es la sanción por el delito de 'Pornografía' si el autor vende material pornográfico?",
+    "options": [
+      "5 a 8 años",
+      "10 a 15 años de pena privativa de libertad",
+      "Multa y clausura de negocio solamente"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Código Penal Boliviano"
+  },
+  {
+    "question": "¿Qué garantiza el Estado para el ingreso de personas con discapacidad a la Universidad (variante 2)?",
+    "options": [
+      "Ingreso libre con adecuaciones curriculares y enseñanza de calidad",
+      "Pago del 100% de la beca comedor",
+      "Exención de presentar examen de grado"
+    ],
+    "answer": 0,
+    "category": "normativa",
+    "difficulty": "media",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Qué agrava la pena de violación con 5 años adicionales?",
+    "options": [
+      "Si ocurre de noche",
+      "Si el autor estuviere encargado de la educación de la víctima",
+      "Si el agresor es mayor de 40 años"
+    ],
+    "answer": 1,
+    "category": "normativa",
+    "difficulty": "alta",
+    "fuente": "Código Penal Boliviano"
+  }
+]

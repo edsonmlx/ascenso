@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
+  <meta name="theme-color" content="#111111">
+  <link rel="manifest" href="manifest.json">
+  <title>ERTEC · Simulacro de Ascenso</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Inter+Tight:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    .hero { background:var(--negro); padding:18px 16px 28px; position:relative; overflow:hidden; }
+    .hero::after { content:''; position:absolute; top:-80px; right:-80px; width:260px; height:260px; background:radial-gradient(circle,rgba(214,43,43,.2) 0%,transparent 68%); pointer-events:none; }
+    .hero-top { display:flex; align-items:center; justify-content:space-between; margin-bottom:16px; }
+    .hero-brand { display:flex; align-items:center; gap:10px; }
+    .hero-ico { width:36px; height:36px; background:var(--rojo); border-radius:9px; display:flex; align-items:center; justify-content:center; font-size:17px; }
+    .hero-brand-name { font-family:'Inter Tight',sans-serif; font-size:16px; font-weight:900; color:#fff; line-height:1; letter-spacing:-.3px; }
+    .hero-brand-sub { font-size:10px; color:rgba(255,255,255,.35); letter-spacing:.5px; text-transform:uppercase; }
+    .hero-acts { display:flex; gap:7px; }
+    .hero-body { position:relative; z-index:1; }
+    .hero-greeting { font-size:12px; color:rgba(255,255,255,.38); margin-bottom:4px; }
+    .hero-title { font-family:'Inter Tight',sans-serif; font-size:26px; font-weight:900; color:#fff; line-height:1.2; margin-bottom:10px; letter-spacing:-.5px; }
+    .hero-title em { color:#FF5555; font-style:normal; }
+    .hero-pills { display:flex; gap:7px; flex-wrap:wrap; }
+    .pill { display:flex; align-items:center; gap:5px; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.1); padding:5px 11px; border-radius:20px; font-size:12px; color:rgba(255,255,255,.6); }
+    .pill strong { color:#fff; }
+
+    .stats-row { display:grid; grid-template-columns:repeat(3,1fr); margin:0 16px; border-radius:14px; overflow:hidden; background:var(--border); box-shadow:var(--sombra); position:relative; z-index:10; margin-top:-14px; }
+    .stat-box { background:var(--bg-card); padding:13px 8px; text-align:center; }
+    .stat-box:not(:last-child) { border-right:1px solid var(--border); }
+    .stat-n { font-family:'Inter Tight',sans-serif; font-size:22px; font-weight:800; color:var(--rojo); line-height:1; }
+    .stat-l { font-size:10px; color:var(--text-sub); text-transform:uppercase; letter-spacing:.5px; margin-top:4px; }
+
+    .sec { padding:20px 16px 0; }
+    .sec-title { font-size:13px; font-weight:800; color:var(--text); margin-bottom:12px; display:flex; align-items:center; gap:8px; }
+    .sec-title span { font-size:11px; color:var(--text-sub); font-weight:500; }
+
+    /* Card oficial grande */
+    .card-oficial {
+      background:var(--negro); border-radius:16px; padding:18px;
+      margin-bottom:12px; cursor:pointer; position:relative; overflow:hidden;
+      transition:var(--ease); border:2px solid rgba(214,43,43,.4);
+      -webkit-tap-highlight-color:transparent;
+    }
+    .card-oficial::before {
+      content:''; position:absolute; top:-50px; right:-50px;
+      width:180px; height:180px;
+      background:radial-gradient(circle,rgba(214,43,43,.3) 0%,transparent 70%);
+      pointer-events:none;
+    }
+    .card-oficial:active { transform:scale(.985); }
+    .card-of-top { display:flex; align-items:flex-start; justify-content:space-between; margin-bottom:11px; }
+    .card-of-ico { width:50px; height:50px; background:var(--rojo); border-radius:13px; display:flex; align-items:center; justify-content:center; font-size:22px; box-shadow:0 6px 16px rgba(214,43,43,.4); }
+    .of-badge { background:rgba(214,43,43,.25); border:1px solid rgba(214,43,43,.5); color:#FF7070; font-size:10px; font-weight:800; padding:4px 10px; border-radius:20px; letter-spacing:1px; text-transform:uppercase; }
+    .card-of-name { font-family:'Inter Tight',sans-serif; font-size:20px; font-weight:800; color:#fff; margin-bottom:5px; letter-spacing:-.3px; }
+    .card-of-desc { font-size:12px; color:rgba(255,255,255,.42); line-height:1.5; }
+    .of-chips { display:flex; gap:6px; flex-wrap:wrap; margin-top:12px; }
+    .of-chip { font-size:11px; font-weight:600; padding:4px 10px; border-radius:8px; background:rgba(255,255,255,.07); color:rgba(255,255,255,.55); }
+    .of-chip.red { background:rgba(214,43,43,.22); color:#FF8080; }
+    .of-chip.grn { background:rgba(0,180,100,.15); color:#50E090; }
+
+    /* Cards de práctica */
+    .practice-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .card-practice {
+      background:var(--bg-card); border:1.5px solid var(--border);
+      border-radius:14px; padding:16px 14px;
+      cursor:pointer; transition:var(--ease);
+      position:relative; overflow:hidden;
+      -webkit-tap-highlight-color:transparent;
+    }
+    .card-practice::before {
+      content:''; position:absolute; left:0; top:0; bottom:0;
+      width:3px; background:var(--c,var(--rojo)); border-radius:0 2px 2px 0;
+    }
+    .card-practice:active { transform:scale(.97); }
+    .card-practice:hover { border-color:var(--c,var(--rojo)); }
+    .cp-ico {
+      font-size:22px; margin-bottom:10px;
+      width:44px; height:44px;
+      background:var(--cb,rgba(214,43,43,.1));
+      border-radius:11px;
+      display:flex; align-items:center; justify-content:center;
+    }
+    .cp-name { font-size:14px; font-weight:800; color:var(--text); margin-bottom:4px; line-height:1.2; }
+    .cp-desc { font-size:11px; color:var(--text-sub); line-height:1.35; margin-bottom:10px; }
+    .cp-footer { display:flex; align-items:center; justify-content:space-between; }
+    .cp-qs { font-size:12px; font-weight:800; color:var(--c,var(--rojo)); }
+    .cp-time { font-size:11px; color:var(--text-sub); }
+
+    /* Historial */
+    .card-hist {
+      background:var(--bg-card); border:1.5px dashed var(--border);
+      border-radius:14px; padding:14px 15px;
+      display:flex; align-items:center; gap:12px;
+      cursor:pointer; transition:var(--ease); margin-top:10px;
+    }
+    .card-hist:active { transform:scale(.985); }
+    .card-hist:hover { border-color:var(--rojo); }
+    .ch-ico { width:44px; height:44px; border-radius:11px; background:rgba(100,100,100,.12); display:flex; align-items:center; justify-content:center; font-size:20px; flex-shrink:0; }
+    .ch-body { flex:1; }
+    .ch-name { font-size:14px; font-weight:800; color:var(--text); margin-bottom:2px; }
+    .ch-sub  { font-size:11px; color:var(--text-sub); }
+
+    /* Últimos resultados */
+    .result-row { display:flex; align-items:center; gap:11px; padding:11px 14px; background:var(--bg-card); border:1.5px solid var(--border); border-radius:12px; margin-bottom:7px; }
+    .result-dot { width:9px; height:9px; border-radius:50%; flex-shrink:0; }
+    .result-dot.pass { background:#00C070; }
+    .result-dot.fail { background:var(--rojo); }
+    .result-info { flex:1; min-width:0; }
+    .result-mode { font-size:13px; font-weight:700; color:var(--text); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+    .result-meta { font-size:11px; color:var(--text-sub); margin-top:1px; }
+    .result-score { font-family:'Inter Tight',sans-serif; font-size:22px; font-weight:800; flex-shrink:0; }
+    .result-score.pass { color:#00C070; }
+    .result-score.fail { color:var(--rojo); }
+
+    .empty-box { background:var(--bg-card); border:1.5px solid var(--border); border-radius:12px; padding:24px 16px; text-align:center; }
+    .empty-box p { font-size:13px; color:var(--text-sub); line-height:1.5; }
+
+    /* Info barra bibliografía */
+    .biblio-bar {
+      background:var(--bg-card); border:1.5px solid var(--border);
+      border-radius:13px; overflow:hidden; margin-top:12px;
+    }
+    .biblio-hdr {
+      display:flex; align-items:center; gap:9px;
+      padding:12px 15px; border-bottom:1px solid var(--border);
+      background:rgba(214,43,43,.06);
+    }
+    .biblio-hdr-title { font-size:13px; font-weight:800; color:var(--text); }
+    .biblio-body { padding:13px 15px; }
+    .biblio-cat { font-size:10px; font-weight:800; color:var(--rojo); text-transform:uppercase; letter-spacing:.8px; margin-bottom:6px; margin-top:10px; }
+    .biblio-cat:first-child { margin-top:0; }
+    .biblio-item { display:flex; align-items:flex-start; gap:7px; margin-bottom:5px; font-size:12px; color:var(--text-sub); line-height:1.45; }
+    .biblio-item::before { content:'›'; color:var(--rojo); font-weight:700; flex-shrink:0; }
+
+    /* Disclaimer */
+    .disclaimer {
+      background:rgba(255,200,0,.06); border:1.5px solid rgba(255,200,0,.2);
+      border-radius:12px; padding:12px 14px;
+      font-size:12px; color:var(--text-sub); line-height:1.5;
+      text-align:center; margin-top:10px;
+    }
+    .disclaimer strong { color:var(--text); }
+
+    .tip-bar { background:var(--bg-card); border:1.5px solid var(--border); border-left:4px solid var(--rojo); border-radius:12px; padding:13px 15px; display:flex; gap:11px; align-items:flex-start; margin-top:10px; }
+    .tip-text { font-size:13px; color:var(--text-sub); line-height:1.5; }
+    .tip-text strong { color:var(--rojo); }
+  </style>
+</head>
+<body>
+
+<div id="loader"><div class="loader-icon">📚</div><div class="loader-ring"></div><div class="loader-txt">Cargando ERTEC...</div></div>
+<div id="toast"></div>
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal-card">
+    <div class="modal-icon" id="modal-icon">⚠️</div>
+    <div class="modal-title" id="modal-title"></div>
+    <div class="modal-desc"  id="modal-desc"></div>
+    <div class="modal-btns">
+      <button class="btn btn-red"   id="modal-ok">Confirmar</button>
+      <button class="btn btn-ghost" id="modal-cancel">Cancelar</button>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-top">
+    <div class="hero-brand">
+      <div class="hero-ico">📚</div>
+      <div>
+        <div class="hero-brand-name">ERTEC</div>
+        <div class="hero-brand-sub">Simulacro de Ascenso</div>
+      </div>
+    </div>
+    <div class="hero-acts">
+      <button class="icon-btn" id="btn-dark" title="Cambiar tema">🌙</button>
+      <button class="icon-btn" id="btn-logout" title="Salir">🚪</button>
+    </div>
+  </div>
+  <div class="hero-body">
+    <div class="hero-greeting">👋 Bienvenido, <strong style="color:rgba(255,255,255,.75)">Docente</strong></div>
+    <h1 class="hero-title">Prepárate para el<br><em>Ascenso 2026</em></h1>
+    <div class="hero-pills">
+      <div class="pill">🎯 <strong id="hp-exams">0</strong> exámenes</div>
+      <div class="pill">📊 Promedio <strong id="hp-avg">--%</strong></div>
+      <div class="pill">🏆 Mejor <strong id="hp-best">--%</strong></div>
+    </div>
+  </div>
+</div>
+
+<!-- Stats -->
+<div class="stats-row">
+  <div class="stat-box"><div class="stat-n" id="s-exams">0</div><div class="stat-l">Exámenes</div></div>
+  <div class="stat-box"><div class="stat-n" id="s-avg">--%</div><div class="stat-l">Promedio</div></div>
+  <div class="stat-box"><div class="stat-n" id="s-best">--%</div><div class="stat-l">Mejor nota</div></div>
+</div>
+
+<!-- MODOS -->
+<div class="sec" style="margin-top:22px">
+  <div class="sec-title">Modos de simulación <span>4 disponibles</span></div>
+
+  <!-- OFICIAL -->
+  <div class="card-oficial" id="card-ascenso_real">
+    <div class="card-of-top">
+      <div class="card-of-ico">🎯</div>
+      <span class="of-badge">⭐ Modo Oficial</span>
+    </div>
+    <div class="card-of-name">Simulacro Ascenso Real 2026</div>
+    <div class="card-of-desc">Distribución exacta según convocatoria oficial del Ministerio de Educación · 518 preguntas en el banco</div>
+    <div class="of-chips">
+      <span class="of-chip red">90 preguntas</span>
+      <span class="of-chip red">2 horas</span>
+      <span class="of-chip grn">60% Pedagogía</span>
+      <span class="of-chip">30% Normativa</span>
+      <span class="of-chip">10% Administrativos</span>
+      <span class="of-chip">📅 18 julio 2026</span>
+    </div>
+  </div>
+
+  <!-- PRÁCTICA POR ÁREA -->
+  <div class="sec-title" style="padding:0;margin-bottom:10px;margin-top:4px">
+    Práctica por área
+  </div>
+  <div class="practice-grid">
+
+    <div class="card-practice" id="card-solo_pedagogia" style="--c:#0077FF;--cb:rgba(0,119,255,.1)">
+      <div class="cp-ico" style="background:rgba(0,119,255,.12)">📚</div>
+      <div class="cp-name">Solo Pedagogía</div>
+      <div class="cp-desc">Neurociencia, currículum, estilos de aprendizaje, innovación educativa</div>
+      <div class="cp-footer">
+        <span class="cp-qs" style="color:#0077FF">40 preg.</span>
+        <span class="cp-time">⏱ 50 min</span>
+      </div>
+    </div>
+
+    <div class="card-practice" id="card-solo_normativa" style="--c:#00AA55;--cb:rgba(0,170,85,.1)">
+      <div class="cp-ico" style="background:rgba(0,170,85,.12)">⚖️</div>
+      <div class="cp-name">Solo Normativa</div>
+      <div class="cp-desc">DS 4688, faltas y sanciones, Ley 223, inclusión, protocolos</div>
+      <div class="cp-footer">
+        <span class="cp-qs" style="color:#00AA55">30 preg.</span>
+        <span class="cp-time">⏱ 40 min</span>
+      </div>
+    </div>
+
+    <div class="card-practice" id="card-solo_administrativos" style="--c:#8855FF;--cb:rgba(136,85,255,.1)" style="grid-column:1/-1">
+      <div class="cp-ico" style="background:rgba(136,85,255,.12)">🗂️</div>
+      <div class="cp-name">Solo Administrativos</div>
+      <div class="cp-desc">Resolución de problemas, convivencia, mediación, escalafón y carrera docente</div>
+      <div class="cp-footer">
+        <span class="cp-qs" style="color:#8855FF">30 preg.</span>
+        <span class="cp-time">⏱ 40 min</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Historial -->
+  <div class="card-hist" id="card-historial">
+    <div class="ch-ico">📊</div>
+    <div class="ch-body">
+      <div class="ch-name">Historial de Resultados</div>
+      <div class="ch-sub">Ver todos tus exámenes, estadísticas y revisar respuestas</div>
+    </div>
+    <span style="font-size:18px;color:var(--text-sub);flex-shrink:0">→</span>
+  </div>
+</div>
+
+<!-- ÚLTIMOS RESULTADOS -->
+<div class="sec" style="margin-top:20px">
+  <div class="sec-title" style="justify-content:space-between">
+    Últimos resultados
+    <a href="history.html" style="font-size:12px;color:var(--rojo);font-weight:700;text-decoration:none">Ver todos →</a>
+  </div>
+  <div id="results-list"></div>
+</div>
+
+<!-- BIBLIOGRAFÍA -->
+<div class="sec" style="margin-top:20px">
+  <div class="sec-title">📖 Fuentes bibliográficas</div>
+  <div class="biblio-bar">
+    <div class="biblio-hdr">
+      <span style="font-size:18px">📚</span>
+      <div class="biblio-hdr-title">Bibliografía oficial Ascenso 2026 — UGPSEP-SI</div>
+    </div>
+    <div class="biblio-body">
+      <div class="biblio-cat">📚 Textos Pedagógicos (60% del examen)</div>
+      <div class="biblio-item">Neurociencia y Neuroaprendizaje — Marilina Rotger</div>
+      <div class="biblio-item">Diseño, Desarrollo e Innovación del Currículum — Sacristán, Feito Alonso, Perrenoud, Clemente Linuesa</div>
+      <div class="biblio-item">Estilos de Aprendizaje y Métodos de Enseñanza — Sáez López</div>
+      <div class="biblio-item">Innovación Educativa — UNESCO</div>
+
+      <div class="biblio-cat">⚖️ Normativa Básica (30% del examen)</div>
+      <div class="biblio-item">Reglamento del Escalafón Nacional — D.S. 04688</div>
+      <div class="biblio-item">Reglamento de Faltas y Sanciones — R.S. 212414</div>
+      <div class="biblio-item">Educación Inclusiva — R.M. 0069/2025</div>
+      <div class="biblio-item">Protocolo y Registro de Rótulos — R.M. 0864/2019</div>
+      <div class="biblio-item">Ley 223 — Personas con Discapacidad</div>
+      <div class="biblio-item">Ley 348 — Vida Libre de Violencia · Guía de Violencia Intrafamiliar</div>
+
+      <div class="biblio-cat">🗂️ Administrativos (10% del examen)</div>
+      <div class="biblio-item">Manual de Resolución de Problemas — SEP/UNICEF</div>
+      <div class="biblio-item">Convivencia Escolar y Resolución Pacífica de Conflictos</div>
+      <div class="biblio-item">Protocolos de Prevención y Actuación ante Violencia</div>
+    </div>
+  </div>
+</div>
+
+<!-- TIP + DISCLAIMER -->
+<div class="sec" style="padding-bottom:36px">
+  <div class="tip-bar">
+    <span style="font-size:18px;flex-shrink:0">📌</span>
+    <div class="tip-text">
+      Examen presencial: <strong>18 de julio 2026</strong> · 90 preguntas · <strong>60% pedagógico · 30% normativa · 10% enc./adm.</strong> · Puntaje mínimo: <strong>60%</strong>
+    </div>
+  </div>
+  <div class="disclaimer">
+    ⚠️ ERTEC es una plataforma <strong>independiente y privada</strong> de preparación docente. No tiene relación ni representación oficial con el Ministerio de Educación ni con el Estado Plurinacional de Bolivia.
+  </div>
+</div>
+
+<script src="js/storage.js"></script>
+<script>
+window.addEventListener('DOMContentLoaded', () => {
+  if (!requireAuth('login.html')) return;
+  applyTheme();
+  renderStats();
+  renderLastResults();
+  hideLoader();
+});
+
+document.getElementById('btn-dark').addEventListener('click', toggleTheme);
+document.getElementById('btn-logout').addEventListener('click', () => {
+  showModal('¿Salir de ERTEC?','Tu historial quedará guardado.','👋',
+    ()=>{ Storage.clearSession(); window.location.href='login.html'; }, ()=>{}
+  );
+});
+
+['ascenso_real','solo_pedagogia','solo_normativa','solo_administrativos'].forEach(id => {
+  document.getElementById(`card-${id}`)?.addEventListener('click', () => {
+    Storage.setPending(id); window.location.href='exam.html';
+  });
+});
+document.getElementById('card-historial')?.addEventListener('click', ()=>window.location.href='history.html');
+
+function renderStats() {
+  const st = Storage.getStats();
+  ['exams','avg','best'].forEach(k => {
+    const val = k==='exams' ? st.totalExams :
+                k==='avg'   ? (st.totalExams?`${st.avgScore}%`:'--%') :
+                               (st.totalExams?`${st.bestScore}%`:'--%');
+    document.getElementById(`hp-${k}`).textContent = val;
+    document.getElementById(`s-${k}`).textContent  = val;
+  });
+  document.getElementById('s-exams').textContent = st.totalExams;
+}
+
+function renderLastResults() {
+  const h = Storage.getHistory(), box = document.getElementById('results-list');
+  if (!h.length) {
+    box.innerHTML=`<div class="empty-box"><div style="font-size:32px;margin-bottom:8px">📭</div><p>Aún no tienes exámenes completados.<br>Elige un modo arriba para comenzar.</p></div>`;
+    return;
+  }
+  box.innerHTML = h.slice(0,4).map(r=>`
+    <div class="result-row">
+      <div class="result-dot ${r.percentage>=60?'pass':'fail'}"></div>
+      <div class="result-info">
+        <div class="result-mode">${r.modeName||r.mode}</div>
+        <div class="result-meta">${r.date} · ${r.time} · ⏱ ${formatTime(r.timeUsed)}</div>
+      </div>
+      <div class="result-score ${r.percentage>=60?'pass':'fail'}">${r.percentage}%</div>
+    </div>`).join('');
+}
+</script>
+<script>if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js');</script>
+</body>
+</html>

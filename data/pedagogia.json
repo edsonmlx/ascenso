@@ -1,0 +1,1922 @@
+[
+  {
+    "question": "Según Paul MacLean, ¿cuál de los tres cerebros es responsable de las funciones ejecutivas como planificar y organizar?",
+    "options": [
+      "El Neocórtex o cerebro racional",
+      "El cerebro límbico o emocional",
+      "El cerebro reptiliano o instintivo"
+    ],
+    "answer": 0,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué nombre recibe el desfase entre nuestro genoma evolucionado para la sabana y el mundo artificial actual?",
+    "options": [
+      "Neuroplasticidad negativa",
+      "Evolución divergente",
+      "Retraso genómico"
+    ],
+    "answer": 2,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Cuál es la unidad básica del aprendizaje que crea nuevas redes ante cada nuevo pensamiento?",
+    "options": [
+      "El axón",
+      "La neurona",
+      "La sinapsis eléctrica"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿En qué consiste la 'plasticidad negativa'?",
+    "options": [
+      "En la muerte neuronal por falta de oxígeno",
+      "En la incapacidad de los adultos para aprender idiomas",
+      "En el desarmado de redes neuronales poco activas o inactivas"
+    ],
+    "answer": 2,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "Para consolidar un aprendizaje, ¿cuántas veces se recomienda repetirlo con frecuencias y formas novedosas?",
+    "options": [
+      "Entre 3 y 5 veces",
+      "De 7 a 10 veces",
+      "Al menos 20 veces"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Cuáles son las seis emociones básicas o primarias identificadas por Paul Ekman?",
+    "options": [
+      "Miedo, aversión, sorpresa, alegría, ira y tristeza",
+      "Alegría, tristeza, amor, odio, sorpresa y calma",
+      "Ira, miedo, asco, curiosidad, envidia y placer"
+    ],
+    "answer": 0,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué diferencia fundamental establece el texto entre sensación y sentimiento?",
+    "options": [
+      "La sensación es mental y el sentimiento es puramente físico",
+      "La sensación es inevitable y fisiológica; el sentimiento es opcional y requiere el cerebro racional",
+      "Ambas son reacciones instintivas del cerebro reptiliano sin diferencia alguna"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué estructura cerebral es la responsable de enviar los recuerdos al hemisferio cerebral para su almacenamiento a largo plazo?",
+    "options": [
+      "La amígdala",
+      "El hipocampo",
+      "El tálamo"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué sucede con la información en el cerebro ante una respuesta de 'lucha o fuga' de la amígdala?",
+    "options": [
+      "Se acelera su paso hacia los lóbulos prefrontales para una decisión lógica",
+      "Se cierra el paso de la información a los centros racionales",
+      "Se almacena directamente en la memoria semántica sin procesar"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "Dentro del circuito de recompensa DAS, ¿qué neurotransmisor se activa para volver al estado de calma tras lograr un objetivo?",
+    "options": [
+      "Dopamina",
+      "Noradrenalina",
+      "Serotonina"
+    ],
+    "answer": 2,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué neurotransmisor es conocido como el 'amigo del aprendizaje' por generar placer y motivación?",
+    "options": [
+      "La acetilcolina",
+      "La dopamina",
+      "El cortisol"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "Según Michael Posner, ¿qué tipo de atención requiere un gasto energético alto, como el que se usa al estudiar?",
+    "options": [
+      "Atención voluntaria",
+      "Atención espontánea",
+      "Atención ejecutiva inconsciente"
+    ],
+    "answer": 0,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Cuál es el tiempo promedio de 'Uptime' (atención máxima) para un alumno de nivel secundario?",
+    "options": [
+      "De 5 a 8 minutos",
+      "Entre 12 y 15 minutos",
+      "De 20 a 25 minutos"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué caracteriza al 'Aprendizaje Profundo' propuesto por Noel Entwistle?",
+    "options": [
+      "La memorización mecánica de fechas y datos",
+      "La intención de desarrollar comprensión personal relacionando ideas nuevas con conocimientos previos",
+      "La reproducción pasiva de la información dictada por el docente"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué hormona se libera como respuesta a la amenaza o peligro, afectando negativamente la memoria a largo plazo?",
+    "options": [
+      "Oxitocina",
+      "Melatonina",
+      "Cortisol"
+    ],
+    "answer": 2,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué es el 'Downtime'?",
+    "options": [
+      "El momento de mayor distracción y aburrimiento del alumno",
+      "El proceso de percepción de información global",
+      "El estado ideal para procesar información y reflexionar internamente"
+    ],
+    "answer": 2,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "Según el texto, ¿qué inteligencia se activa al visualizar y manipular objetos mentalmente?",
+    "options": [
+      "Inteligencia Espacial",
+      "Inteligencia Lógico-Matemática",
+      "Inteligencia Naturalista"
+    ],
+    "answer": 0,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué neurotransmisor se activa ante la falta de luz adecuada en el aula, provocando sueño?",
+    "options": [
+      "Serotonina",
+      "Melatonina",
+      "Noradrenalina"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿En qué consiste la técnica de evaluación de los 'Cinco segundos'?",
+    "options": [
+      "En dar cinco segundos para que los alumnos salgan al recreo",
+      "En hacer una pregunta oral y que todos respondan por escrito (Sí/No) simultáneamente",
+      "En una carrera de obstáculos física para desestresar al cerebro"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Por qué es fundamental la hidratación para el cerebro según Rotger?",
+    "options": [
+      "Porque el agua transporta la glucosa necesaria para el hipocampo",
+      "Porque mejora el estado de ánimo, la memoria y la concentración",
+      "Porque evita que la amígdala se inflame por el estrés"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Cómo define Goodlad el 'currículum básico'?",
+    "options": [
+      "Los contenidos que los padres consideran importantes para sus hijos",
+      "Una especificación de los campos estimados esenciales para todos los estudiantes",
+      "El conjunto de materias optativas de libre elección"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "Según Apple, ¿cuál es una de las principales críticas al currículum básico obligatorio?",
+    "options": [
+      "Que es demasiado corto y fácil para los alumnos",
+      "Que impone una supuesta 'cultura común' que es en realidad una imposición neoconservadora",
+      "Que no incluye suficientes horas de educación física"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "alta",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿Qué implica la 'interdisciplinariedad' en el diseño curricular?",
+    "options": [
+      "Que cada profesor se especialice solo en su propia materia",
+      "La relación de conocimientos de distintas materias para construir un conocimiento nuevo y relevante",
+      "Eliminar todas las materias para enseñar solo valores morales"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "Etimológicamente, ¿qué significaba 'currículum' en su origen romano?",
+    "options": [
+      "Un libro de leyes",
+      "El camino o carrera de honores (cursus honorum)",
+      "El registro de impuestos"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿Qué función unificadora cumple el currículum según Gimeno Sacristán?",
+    "options": [
+      "Actúa como una partitura que articula episodios aislados de acciones",
+      "Obliga a todos los alumnos a vestir el mismo uniforme",
+      "Elimina la necesidad de que existan profesores especialistas"
+    ],
+    "answer": 0,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿Cuál es el riesgo de la 'escuela graduada' respecto a la diversidad?",
+    "options": [
+      "Que permite que cada niño aprenda a su propio ritmo sin límites",
+      "Que establece una norma de progreso lineal que etiqueta como 'anormal' a quien se desvía del ritmo estándar",
+      "Que es demasiado económica y baja la calidad"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿Qué es el 'currículum oculto' según Philippe Perrenoud?",
+    "options": [
+      "Los planes de estudio que la administración no publica",
+      "Los aprendizajes derivados de las rutinas y normas de la vida escolar no explicitados",
+      "Las materias que solo se enseñan en escuelas privadas"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿A qué se refiere la 'balcanización curricular' mencionada por Rafael Feito?",
+    "options": [
+      "A la enseñanza de la historia de los países balcánicos",
+      "A la fragmentación del conocimiento en asignaturas aisladas e inconexas",
+      "Al proceso de descentralización de los centros escolares"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Feito Alonso"
+  },
+  {
+    "question": "Según el texto, ¿cuál es el 'monopolio' que ostenta el libro de texto en las aulas?",
+    "options": [
+      "Es la única herramienta legal permitida",
+      "Es la fuente de información prácticamente exclusiva, mediadora de la cultura en clase",
+      "Es el que decide los salarios de los profesores"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿Qué caracteriza a la 'escuela comprensiva'?",
+    "options": [
+      "La separación de alumnos por niveles de capacidad desde los 6 años",
+      "El mantenimiento de todos los alumnos juntos con un currículum común, evitando la segregación temprana",
+      "La enseñanza basada únicamente en la memorización de catecismos"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿Qué es el 'currículum real' en comparación con el formal?",
+    "options": [
+      "El que aparece exclusivamente en el Boletín Oficial del Estado",
+      "El que se lleva a cabo de verdad en la práctica escolar cotidiana ante sucesos inesperados",
+      "El que los alumnos estudian solos en su casa sin ayuda del docente"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿Qué implica la 'socialización homogeneizadora' de la escuela?",
+    "options": [
+      "Fomentar que cada alumno sea totalmente distinto a los demás",
+      "Compartir rasgos de pensamiento, valores y reglas comunes con otros",
+      "Eliminar las materias de ciencias para enseñar solo artes"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "Según Rafael Feito, ¿cuál es la principal función de los exámenes tradicionales hoy en día?",
+    "options": [
+      "Fomentar la creatividad del alumnado",
+      "Actuar como mecanismos para librarse de los alumnos menos 'académicos'",
+      "Ayudar a que todos los niños sean felices"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "alta",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Feito Alonso"
+  },
+  {
+    "question": "¿Qué sugiere el concepto de 'intermediación didáctica'?",
+    "options": [
+      "Que el conocimiento científico debe pasar directamente al alumno sin cambios",
+      "Que la cultura debe ser elaborada y transformada para ser asimilable por los estudiantes",
+      "Que el profesor debe ser sustituido por una máquina"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "En la escuela, ¿qué significa aprender el 'oficio de alumno'?",
+    "options": [
+      "Estudiar para ser profesor en el futuro",
+      "Adquirir los saberes, reglas y actitudes necesarios para sobrevivir y funcionar en la organización escolar",
+      "Aprender una técnica manual como carpintería o albañilería"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Perrenoud"
+  },
+  {
+    "question": "¿Qué problema plantea Gimeno sobre la evaluación de la calidad educativa?",
+    "options": [
+      "Que es imposible medir nada en educación",
+      "Que los fines educativos más profundos (solidaridad, autonomía) no son fácilmente cuantificables",
+      "Que se gasta demasiado dinero en papel para los exámenes"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿Cuál es la 'miseria' del libro de texto según Gimeno?",
+    "options": [
+      "Que es muy caro para las familias",
+      "Que reduce y depaupera la cultura al ser el único mediador, limitando otras fuentes de experiencia",
+      "Que las cubiertas no son lo suficientemente coloridas"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "La 'pedagogía de la complejidad' busca que:",
+    "options": [
+      "Los exámenes sean tan difíciles que nadie pueda aprobar",
+      "Las tareas sean retadoras y atractivas para todos sin obligar a todos a hacer lo mismo",
+      "Se enseñe física cuántica en la educación infantil"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿Qué define al 'ámbito político' del currículum?",
+    "options": [
+      "La selección de la cultura escolar y los objetivos generales del sistema",
+      "La elección del color de las paredes del centro",
+      "El control de la asistencia de los padres a las reuniones"
+    ],
+    "answer": 0,
+    "category": "pedagogia",
+    "difficulty": "alta",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿Cuál es el significado de la 'originalidad' en el entorno escolar según Stuart Mill?",
+    "options": [
+      "Es el valor más premiado por todos los profesores tradicionales",
+      "Es algo que los seres vulgares (o la norma escolar) no pueden comprender ni tolerar",
+      "Es la capacidad de copiar exactamente lo que dice el libro"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "alta",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿Qué es el aprendizaje según la definición de Sáez López?",
+    "options": [
+      "Un proceso de asimilación de información con un cambio resultante en el comportamiento",
+      "La memorización momentánea de datos para un examen",
+      "Un proceso puramente genético e instintivo"
+    ],
+    "answer": 0,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "¿Cuál es la principal característica del 'Aprendizaje Significativo' de Ausubel?",
+    "options": [
+      "Aprender de memoria listas de palabras sin sentido",
+      "Conectar el nuevo conocimiento con el que ya se poseía de forma comprensiva",
+      "Usar mucha tecnología moderna sin importar el contenido"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "En el modelo de Kolb, ¿qué capacidad implica crear nuevos conceptos e integrar observaciones en teorías lógicas?",
+    "options": [
+      "Experiencia Concreta (EC)",
+      "Observación Reflexiva (OR)",
+      "Conceptualización Abstracta (CA)"
+    ],
+    "answer": 2,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "Los alumnos con estilo de aprendizaje 'Convergente' se caracterizan por:",
+    "options": [
+      "Ser muy emotivos y preferir las personas a las cosas",
+      "Poseer pensamiento abstracto y procesamiento activo, buscando aplicación práctica a las ideas",
+      "Ser grandes imaginadores con múltiples puntos de vista"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "¿Qué nivel de la Taxonomía de Bloom implica el desglose de materiales para entender su estructura organizativa?",
+    "options": [
+      "Comprensión",
+      "Análisis",
+      "Evaluación"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "¿Cuál es el objetivo principal del método de 'Jigsaw' o rompecabezas?",
+    "options": [
+      "Resolver un puzzle físico en el menor tiempo posible",
+      "Fomentar la interdependencia positiva donde cada alumno se vuelve 'experto' y enseña a su grupo",
+      "Evaluar el rendimiento individual de forma aislada y competitiva"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "¿Qué define a la 'motivación intrínseca'?",
+    "options": [
+      "El deseo de obtener dinero o premios externos",
+      "El impulso por el interés o disfrute en la tarea misma que reside dentro del individuo",
+      "El miedo al castigo físico por parte del docente"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "En el Aprendizaje Basado en Problemas (ABP), ¿cuál es el papel del docente?",
+    "options": [
+      "Ser un diseminador de verdades absolutas",
+      "Actuar como un facilitador o tutor del proceso",
+      "Corregir solo la ortografía de los informes"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "¿Qué caracteriza a los 'Aprendices Globales'?",
+    "options": [
+      "Aprenden en pasos lineales lógicos siguiendo al anterior",
+      "Aprenden en grandes saltos, absorbiendo material al azar hasta que ven la conexión de repente",
+      "Solo pueden aprender si viajan por todo el mundo"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "Según el modelo de Lowman, un 'Maestro Completo' (Celda 9) destaca por:",
+    "options": [
+      "Bajo entusiasmo intelectual y alta relación interpersonal",
+      "Alta capacidad para estimular emocional e intelectualmente a los alumnos",
+      "Ser muy distante, frío y controlador"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "¿Qué es el 'Efecto Panoli' en el aprendizaje cooperativo?",
+    "options": [
+      "Cuando todos los alumnos aprueban sin estudiar",
+      "Cuando los sujetos que trabajan se frustran al ver que otros se aprovechan de su esfuerzo",
+      "Cuando el profesor se olvida de traer el material"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "El condicionamiento operante de Skinner sostiene que el aprendizaje depende de:",
+    "options": [
+      "Los planetas",
+      "Sus consecuencias (refuerzos o castigos)",
+      "La herencia genética exclusivamente"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "¿Qué inteligencia de Gardner se activa en situaciones de introspección y conocimiento de los sentimientos propios?",
+    "options": [
+      "Inteligencia Interpersonal",
+      "Inteligencia Intrapersonal",
+      "Inteligencia Espacial"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "¿Cuál es el primer paso en los '7 pasos del ABP'?",
+    "options": [
+      "Definir el problema",
+      "Explicar términos y conceptos desconocidos",
+      "Informar y evaluar"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "El 'aprendizaje asincrónico' se caracteriza por:",
+    "options": [
+      "La comunicación cara a cara en tiempo real",
+      "La flexibilidad, donde la enseñanza y el aprendizaje ocurren en momentos diferentes",
+      "El uso obligatorio de una radio antigua"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "Según Maslow, ¿cuáles son las necesidades que deben satisfacerse primero?",
+    "options": [
+      "Autorrealización y estética",
+      "Necesidades de deficiencia (fisiológicas, seguridad, pertenencia, estima)",
+      "Reconocimiento social y fama"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "¿Qué método de enseñanza es el más común pero descuida la reacción de la audiencia?",
+    "options": [
+      "Método de proyectos",
+      "Lección magistral o conferencia",
+      "Juego de roles"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "¿Qué es un 'Aprendizaje Organizativo Tecnológico-Científico'?",
+    "options": [
+      "Comprar computadoras nuevas cada año",
+      "El basado en la explicación de la realidad de la organización para transformarla con mejoras fundamentadas",
+      "Repetir las mismas rutinas administrativas desde hace 50 años"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "alta",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "La 'Interdependencia Positiva' en el aprendizaje cooperativo significa que:",
+    "options": [
+      "Cada alumno debe trabajar solo",
+      "Uno no puede tener éxito si todos los demás miembros del grupo no lo tienen",
+      "El profesor depende totalmente del director"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "¿Qué caracteriza al 'Aprendizaje Tangencial'?",
+    "options": [
+      "Aprender algo por error mientras se duerme",
+      "Autoeducarse en un tema que surge dentro de un contexto lúdico o de disfrute previo",
+      "No aprender nada importante"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "Según la UNESCO, la innovación educativa es:",
+    "options": [
+      "Un acto deliberado y planificado para solucionar problemas y lograr mayor calidad",
+      "Cualquier cambio que ocurra por accidente en la escuela",
+      "La compra masiva de uniformes nuevos"
+    ],
+    "answer": 0,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "¿Cuál es la diferencia entre 'innovación' y 'mejora'?",
+    "options": [
+      "No hay diferencia, son sinónimos",
+      "La mejora es un ajuste; la innovación es una transformación estructural del sentido educativo",
+      "La mejora es para escuelas públicas y la innovación para privadas"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "¿Qué son los 'modelos mentales'?",
+    "options": [
+      "Maquetas de edificios escolares",
+      "Estructuras de pensamiento y creencias que condicionan nuestras acciones sin que nos demos cuenta",
+      "Programas de diseño por computadora"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "¿Qué papel juega el 'conflicto cognitivo' en el proceso innovador?",
+    "options": [
+      "Es algo que debe ser eliminado de inmediato",
+      "Es necesario para el aprendizaje, aunque genere desequilibrio e incertidumbre inicial",
+      "Es una señal de que la escuela va a cerrar"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "La 'micropolítica' escolar se refiere a:",
+    "options": [
+      "La política del gobierno nacional",
+      "El uso del poder formal e informal por individuos y grupos para alcanzar sus metas",
+      "El reglamento de disciplina del alumnado"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "alta",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "¿Cuál es la primera fase del ciclo de innovación educativa?",
+    "options": [
+      "Planificación",
+      "Intencionalidad (¿qué se quiere transformar y por qué?)",
+      "Evaluación final"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "Una escuela que innova considera al docente como:",
+    "options": [
+      "Un simple ejecutor de libretos predefinidos",
+      "Un autor del cambio capaz de reflexionar sobre su propia práctica",
+      "Un vigilante de pasillos"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "¿Qué significa que la innovación tiene un carácter 'sistémico'?",
+    "options": [
+      "Que solo afecta a los sistemas informáticos",
+      "Que cualquier cambio en un componente repercute en los demás componentes de la escuela",
+      "Que el proceso es automático y no requiere personas"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "La 'conciencia utópica' mencionada por Freire implica:",
+    "options": [
+      "Soñar con imposibles sin actuar",
+      "Movilizar la voluntad para transformar la realidad educativa corriente",
+      "Leer solo libros de fantasía"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "¿Qué factor institucional favorece el cambio según Blase y Blase?",
+    "options": [
+      "El liderazgo autoritario y el control estricto",
+      "El liderazgo facilitador y el gobierno compartido",
+      "La falta de reuniones entre profesores"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "El 'status quo' en una institución educativa tiende a:",
+    "options": [
+      "Promover cambios radicales cada semana",
+      "Preservar lo que parece 'natural y adecuado', descartando posibilidades de cambio",
+      "Desaparecer en cuanto llega un nuevo director"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "¿Qué es la 'sistematización' de una experiencia innovadora?",
+    "options": [
+      "Guardar los papeles en carpetas por orden alfabético",
+      "Un proceso de construcción colectiva de conocimiento a partir de la práctica vivida",
+      "Seguir un manual de instrucciones al pie de la letra"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "En la fase de 'Implementación y desarrollo', la flexibilidad es fundamental para:",
+    "options": [
+      "No hacer nada de lo planeado",
+      "Tomar en consideración los imprevistos y redirigir las acciones mediante la reflexión",
+      "Cambiar de proyecto cada día"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "¿Qué actitud deben tener los docentes en una escuela innovadora respecto a sus colegas?",
+    "options": [
+      "Trabajar de forma aislada para que nadie copie sus ideas",
+      "Apertura al intercambio y a la discusión pública de sus prácticas",
+      "Competir para ver quién es el mejor"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "La innovación educativa busca pasar del aprendizaje pasivo a:",
+    "options": [
+      "Un aprendizaje basado en la interacción y construcción colectiva",
+      "Un aprendizaje basado solo en ver televisión en clase",
+      "Un aprendizaje sin ningún tipo de esfuerzo"
+    ],
+    "answer": 0,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "¿Qué dispositivo básico del aprendizaje se define como un 'proceso selectivo, sinónimo de esfuerzo y concentración'?",
+    "options": [
+      "Memoria",
+      "Atención",
+      "Motivación"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Cuál es el 'epicentro' de la atención ejecutiva en el cerebro?",
+    "options": [
+      "El cerebelo",
+      "La corteza cingulada anterior",
+      "El lóbulo occipital"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "alta",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "La 'poda neuronal' es un proceso que:",
+    "options": [
+      "Mata neuronas sanas por falta de nutrición",
+      "Elimina conexiones poco utilizadas para asegurar disponibilidad cerebral para las conexiones frecuentes",
+      "Ocurre solo en personas mayores de 80 años"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué tipo de memoria registra hechos y datos personales, así como el estado mental del momento en que ocurrieron?",
+    "options": [
+      "Memoria semántica",
+      "Memoria episódica",
+      "Memoria procedimental"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "Según el texto, ¿qué color en el aula se asocia con la 'pureza, optimismo y limpieza'?",
+    "options": [
+      "Rojo",
+      "Blanco",
+      "Negro"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué es el 'secuestro amigdalar'?",
+    "options": [
+      "Una técnica para mejorar la memoria",
+      "Una respuesta emocional intensa que impide una respuesta lógica y adaptativa",
+      "Un proceso de limpieza de neurotransmisores"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "En el experimento de Pavlov, el sonido de la campana antes de la comida es un:",
+    "options": [
+      "Estímulo incondicionado",
+      "Estímulo artificial o condicionado",
+      "Refuerzo negativo"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "¿Qué inteligencia según Gardner destaca por la sensibilidad al ritmo, el tono y el timbre?",
+    "options": [
+      "Inteligencia Espacial",
+      "Inteligencia Musical",
+      "Inteligencia Cinestésica"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "El 'currículum formal' se puede comparar metafóricamente con:",
+    "options": [
+      "La música que se ejecuta en vivo",
+      "La trama o la partitura de una obra",
+      "El público que asiste al concierto"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿Qué sentimiento genera la liberación de oxitocina mediante la 'técnica de los abrazos'?",
+    "options": [
+      "Ira y competencia",
+      "Alegría, confianza y alivio del estrés",
+      "Hambre y sueño"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué define a una 'Organización que Aprende'?",
+    "options": [
+      "Una que compra muchos libros cada año",
+      "Una capaz de auto-revisarse, diagnosticar sus fallas y transferir saber a nuevas situaciones",
+      "Una que tiene los alumnos más ricos de la ciudad"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "El 'Efecto Mateo o de tijeras' en el trabajo grupal ocurre cuando:",
+    "options": [
+      "Todos obtienen la misma nota",
+      "Los alumnos muy motivados trabajan mucho y dejan a los otros atrás",
+      "El profesor divide el papel con tijeras"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "El aprendizaje 'episódico' es aquel que:",
+    "options": [
+      "Solo dura 5 minutos",
+      "Se produce como resultado de un evento o suceso específico",
+      "Ocurre solo en las series de televisión"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué se recomienda hacer con la disposición de los bancos en un 'aula con cerebro'?",
+    "options": [
+      "Atornillarlos al suelo para que no se muevan",
+      "Variar la disposición (en U, mesas redondas, en el suelo) según la actividad",
+      "Quitar todos los bancos y que los alumnos estén de pie"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Cuál es el principal objetivo de la evaluación asertiva según Rotger?",
+    "options": [
+      "Castigar a los que no estudian",
+      "Ser una herramienta para el desarrollo de la comprensión y no generar estrés bloqueador",
+      "Clasificar a los alumnos en 'buenos' y 'malos'"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué significa 'autopoiesis' en el contexto de un sistema abierto?",
+    "options": [
+      "Que el sistema se destruye a sí mismo",
+      "La capacidad de organización y reproducción de lo vivo",
+      "Escribir poemas de forma automática"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "alta",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "En la 'pedagogía por objetivos', Gimeno critica la obsesión por:",
+    "options": [
+      "El bienestar del alumno",
+      "La eficiencia y la medición de conductas observables",
+      "El uso de cuentos en clase"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "alta",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿Qué es un 'estudiante reflexivo' según el texto?",
+    "options": [
+      "Alguien que actúa antes de pensar",
+      "Alguien que prefiere pensar en silencio y trabajar solo antes de actuar",
+      "Alguien que nunca piensa en nada"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "¿Qué promueve el 'liderazgo facilitador' del director?",
+    "options": [
+      "La competencia entre docentes",
+      "El compromiso con decisiones alcanzadas democráticamente y la aceptación de riesgos",
+      "Seguir las órdenes del Ministerio sin cuestionar nada"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "Finalmente, ¿cuál es el 'órgano del aprendizaje' según Marilina Rotger?",
+    "options": [
+      "El corazón",
+      "El cerebro",
+      "Los pulmones"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué característica define al cerebro reptiliano dentro del modelo de Paul MacLean?",
+    "options": [
+      "Es el asiento de la inteligencia intelectual y el pensamiento abstracto",
+      "Reacciona ante funciones vitales automáticas y nos hace vivir solo en el momento presente",
+      "Se encarga principalmente de los pasos iniciales del proceso de memorización"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿A qué se refiere el término 'retraso genómico'?",
+    "options": [
+      "Al desfase entre nuestro genoma, preparado para la sabana, y el entorno artificial actual",
+      "A la incapacidad del cerebro para generar neurogénesis después de la adultez",
+      "Al desarmado de redes neuronales por falta de estimulación externa"
+    ],
+    "answer": 0,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Cuál es el papel del hipocampo en el sistema límbico?",
+    "options": [
+      "Determinar qué recuerdos se almacenan y actuar como banco de memoria emocional",
+      "Ejecutar funciones ejecutivas como la planificación y organización",
+      "Enviar recuerdos a la parte apropiada del hemisferio cerebral para su almacenamiento a largo plazo"
+    ],
+    "answer": 2,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "Según Paul Ekman, ¿cuál de estas emociones se considera 'neutral' por depender de la situación?",
+    "options": [
+      "La alegría",
+      "La sorpresa",
+      "El asco o aversión"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué sucede mecánicamente en el cerebro durante un 'secuestro amigdalar'?",
+    "options": [
+      "Se acelera la comunicación entre el tálamo y la corteza prefrontal",
+      "Se abre el paso de información hacia las redes cognitivas racionales",
+      "Se cierra el paso de la información a los lóbulos prefrontales, impidiendo una respuesta lógica"
+    ],
+    "answer": 2,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "En el circuito de recompensa DAS, ¿qué función cumple la Noradrenalina (A)?",
+    "options": [
+      "Generar calma y volver al estado normal tras lograr un objetivo",
+      "Regular el placer y motivar el movimiento inicial",
+      "Controlar el enfoque mental y preparar el cuerpo para la acción"
+    ],
+    "answer": 2,
+    "category": "pedagogia",
+    "difficulty": "alta",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Cuál es el neurotransmisor que se activa ante la falta de luz y provoca sueño?",
+    "options": [
+      "Melatonina",
+      "Serotonina",
+      "Dopamina"
+    ],
+    "answer": 0,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué define a la 'plasticidad negativa'?",
+    "options": [
+      "La creación de redes neuronales ante un pensamiento triste",
+      "El desarmado o desecho de redes neuronales poco activas o inactivas",
+      "El daño cerebral permanente causado por el cortisol elevado"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "Según Michael Posner, ¿qué red de atención regula la planificación y toma de decisiones de mayor orden?",
+    "options": [
+      "La atención ejecutiva",
+      "El foco sensorial",
+      "La conciencia espontánea"
+    ],
+    "answer": 0,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Cuál es el tiempo máximo de 'Uptime' (atención máxima) para un adulto mayor de 18 años?",
+    "options": [
+      "Entre 12 y 15 minutos",
+      "Entre 15 y 18 minutos",
+      "Hasta 45 minutos si el tema es de interés"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué caracteriza a la memoria declarativa semántica?",
+    "options": [
+      "Registrar hechos personales y el estado mental del momento",
+      "Guardar habilidades motoras que se realizan automáticamente",
+      "Ser un archivo de conocimientos conceptuales"
+    ],
+    "answer": 2,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué hormona se secreta ante una respuesta amigdalina de amenaza, bloqueando la memoria a largo plazo?",
+    "options": [
+      "Oxitocina",
+      "Cortisol",
+      "Acetilcolina"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "Según la teoría de Donald Hebb (1949), ¿cómo se incrementa el valor de una conexión sináptica?",
+    "options": [
+      "Mediante la poda neuronal programada",
+      "Si las neuronas se activan repetidas veces de forma simultánea",
+      "Mediante un único impacto emocional fuerte de carácter negativo"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "alta",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿En qué estado el cerebro realiza asociaciones visuales y diálogo interno para procesar información?",
+    "options": [
+      "En el estado de Uptime",
+      "En el estado de SARA activo",
+      "En el estado de Downtime"
+    ],
+    "answer": 2,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué inteligencia según Gardner implica la capacidad de percibir realidades espirituales y realizar autorreflexión?",
+    "options": [
+      "Inteligencia Intrapersonal",
+      "Inteligencia Interpersonal",
+      "Inteligencia Existencial-Naturalista"
+    ],
+    "answer": 0,
+    "category": "pedagogia",
+    "difficulty": "alta",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Cuántas veces se debe repetir un aprendizaje con novedad para consolidar una red neuronal de largo plazo?",
+    "options": [
+      "De 3 a 5 veces",
+      "De 7 a 10 veces",
+      "Exactamente 21 veces según la regla del hábito"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué dispositivo básico del aprendizaje es un conjunto de condiciones que hacen posible el inicio de un condicionamiento?",
+    "options": [
+      "La atención",
+      "La memoria",
+      "La motivación"
+    ],
+    "answer": 2,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué estructura cerebral determina qué información debe pasar al sistema límbico basándose en estímulos sensoriales?",
+    "options": [
+      "La corteza cingulada anterior",
+      "El Sistema Activador Reticular Ascendente (SARA)",
+      "El cuerpo calloso"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "alta",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué técnica busca liberar oxitocina para generar confianza y aliviar el estrés en el aula?",
+    "options": [
+      "La técnica de los cinco segundos",
+      "La técnica de los abrazos",
+      "El panel de la emoción"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué color se asocia en el aula con la serenidad, lo místico y lo elegante?",
+    "options": [
+      "Azul",
+      "Púrpura",
+      "Rosa"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué proceso persigue eliminar conexiones poco utilizadas para asegurar disponibilidad cerebral?",
+    "options": [
+      "Potenciación a largo plazo (PLP)",
+      "Poda neuronal o poda de axones",
+      "Neurogénesis"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué tipo de inteligencia destaca en el reconocimiento de sonidos, ritmos y tonos?",
+    "options": [
+      "Inteligencia Espacial",
+      "Inteligencia Musical",
+      "Inteligencia Lingüística"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué sentimiento es una emoción secundaria derivada de la ira según el texto?",
+    "options": [
+      "La violencia",
+      "La depresión",
+      "La inseguridad"
+    ],
+    "answer": 0,
+    "category": "pedagogia",
+    "difficulty": "alta",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "Según Gimeno Sacristán, ¿qué función paradójica cumple el currículum?",
+    "options": [
+      "Unifica la enseñanza pero refuerza las fronteras entre asignaturas",
+      "Da libertad total al profesor pero limita el aprendizaje del alumno",
+      "Es un plan de estudios secreto que solo conocen los directores"
+    ],
+    "answer": 0,
+    "category": "pedagogia",
+    "difficulty": "alta",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿Qué riesgo conlleva la 'escuela graduada' respecto al progreso de los alumnos?",
+    "options": [
+      "Que permite que todos los niños sean genios al mismo tiempo",
+      "Que establece un ritmo normalizado que etiqueta como 'anormal' a quien se desvía",
+      "Que elimina la necesidad de realizar exámenes y evaluaciones"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿Qué es el 'currículum oculto' según Philippe Perrenoud (segunda variante)?",
+    "options": [
+      "Los libros que están prohibidos por la administración escolar",
+      "Las lecciones que los profesores enseñan fuera del horario oficial",
+      "Aprendizajes derivados de rutinas y normas de la vida escolar no explicitados"
+    ],
+    "answer": 2,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Perrenoud"
+  },
+  {
+    "question": "¿A qué se refiere Rafael Feito con la 'balcanización curricular' (variante 2)?",
+    "options": [
+      "Al estudio exclusivo de la geografía europea",
+      "A la fragmentación del conocimiento en asignaturas aisladas e inconexas",
+      "Al proceso de descentralización administrativa de los centros"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Feito Alonso"
+  },
+  {
+    "question": "¿Qué caracteriza a la 'escuela comprensiva' (variante 2)?",
+    "options": [
+      "Mantener a todos los alumnos juntos con un currículum común el mayor tiempo posible",
+      "Separar a los alumnos por su coeficiente intelectual desde los 6 años",
+      "Ofrecer solo materias artísticas para que todos comprendan el mundo"
+    ],
+    "answer": 0,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "Según Rafael Feito, ¿en qué consiste aprender el 'oficio de alumno'?",
+    "options": [
+      "Estudiar para ser un futuro profesor universitario",
+      "Adquirir las reglas y actitudes necesarias para funcionar en la organización escolar",
+      "Aprender una técnica manual como carpintería o costura dentro del aula"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Feito Alonso"
+  },
+  {
+    "question": "¿Qué implica la 'intermediación didáctica' en la enseñanza (variante 2)?",
+    "options": [
+      "Que el docente no debe intervenir para que el niño aprenda solo",
+      "Que la cultura científica debe ser transformada para ser asimilable por los estudiantes",
+      "Que los padres deben ser los únicos mediadores del conocimiento"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿Cuál es el problema de la 'pedagogía por objetivos' según Gimeno?",
+    "options": [
+      "La obsesión por la eficiencia y la medición de conductas observables",
+      "Que no plantea metas claras para los estudiantes distraídos",
+      "Que es demasiado cara de implementar en países en desarrollo"
+    ],
+    "answer": 0,
+    "category": "pedagogia",
+    "difficulty": "alta",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿Qué propone la 'globalización curricular' inspirada en Decroly?",
+    "options": [
+      "Que todas las escuelas del mundo usen el mismo libro de texto",
+      "Organizar el conocimiento en 'centros de interés' basados en necesidades infantiles",
+      "Estudiar solo temas relacionados con la economía global"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿A qué se refiere la 'inseguridad lingüística' según Alain Bentolila?",
+    "options": [
+      "Al miedo a hablar en un idioma extranjero como el inglés",
+      "A la incapacidad de expresar con precisión el pensamiento propio, lo que genera exclusión",
+      "A no saber escribir correctamente en una computadora"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "alta",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿Qué caracteriza a una 'pedagogía de la complejidad' (variante 2)?",
+    "options": [
+      "Tareas que son atractivas y retadoras para todos sin obligar a todos a hacer lo mismo",
+      "Exámenes tan difíciles que solo el 1% de los alumnos pueda aprobar",
+      "El uso de lenguajes técnicos que los niños no puedan comprender inicialmente"
+    ],
+    "answer": 0,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿Qué función cumple la 'asamblea' en la educación infantil?",
+    "options": [
+      "Es un espacio para que los niños elijan al director de la escuela",
+      "Es un escenario para verbalizar experiencias, sentimientos y procesos de aprendizaje",
+      "Es un momento de silencio absoluto para que los niños duerman"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "Según el informe PISA, ¿qué se evalúa primordialmente?",
+    "options": [
+      "La memorización exacta de fechas históricas nacionales",
+      "El modo en que el alumnado aplica conocimientos a situaciones concretas y novedosas",
+      "La caligrafía y ortografía en papel pergamino"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿Qué implica el 'vocacionalismo' en los currícula actuales?",
+    "options": [
+      "Fomentar la libre expresión artística por encima de todo",
+      "Seleccionar contenidos por su valor de aplicación utilitaria en el mercado laboral",
+      "Obligar a todos los niños a ser médicos o ingenieros"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿Qué significa 'autopoiesis' aplicado a un sistema escolar innovador?",
+    "options": [
+      "La capacidad de una organización para reproducirse y mantenerse como sistema vivo",
+      "La tendencia de las escuelas a cerrarse al entorno exterior",
+      "El proceso de escribir poesía de forma automática en clase de lengua"
+    ],
+    "answer": 0,
+    "category": "pedagogia",
+    "difficulty": "alta",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "En el modelo de Kolb, ¿qué capacidad implica involucrarse por completo en experiencias nuevas sin prejuicios?",
+    "options": [
+      "Conceptualización Abstracta (CA)",
+      "Experiencia Concreta (EC)",
+      "Observación Reflexiva (OR)"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "Los alumnos 'Convergentes' destacan por:",
+    "options": [
+      "Ser muy emotivos y preferir las personas a las cosas",
+      "Poseer pensamiento abstracto y buscar la aplicación práctica a las ideas",
+      "Tener gran imaginación y generar múltiples ideas divergentes"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "¿Qué caracteriza al estilo de aprendizaje 'Asimilador'?",
+    "options": [
+      "La capacidad para entender gran cantidad de información y organizarla de forma lógica",
+      "El gusto por asumir riesgos y poner en marcha planes de acción inmediatos",
+      "La preferencia por el trabajo manual y la actividad física constante"
+    ],
+    "answer": 0,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "Según la Taxonomía de Bloom, ¿qué nivel implica aplicar conocimientos de forma creativa para producir un todo nuevo?",
+    "options": [
+      "Comprensión",
+      "Síntesis",
+      "Conocimiento"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "En los 7 pasos del ABP, ¿qué se hace en el paso de 'Torbellino de ideas'?",
+    "options": [
+      "Evaluar el comportamiento del tutor",
+      "Analizar el problema buscando múltiples explicaciones iniciales",
+      "Corregir la ortografía del informe final"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "¿Qué inteligencia según Gardner se activa al usar mapas y visualizar objetos mentalmente?",
+    "options": [
+      "Inteligencia Lingüística",
+      "Inteligencia Visual-espacial",
+      "Inteligencia Interpersonal"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "¿Qué define a una 'Organización que Aprende' (OA)?",
+    "options": [
+      "Una que compra muchos libros de texto cada año",
+      "Una capaz de auto-revisarse, diagnosticar mejoras y consolidar su propio saber",
+      "Una que tiene los alumnos con las notas más altas del país"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "Según la UNESCO (2014), la innovación educativa es:",
+    "options": [
+      "La compra masiva de computadoras para todas las aulas",
+      "Un acto deliberado y planificado de solución de problemas para lograr mayor calidad",
+      "Cualquier cambio que ocurra por accidente durante el recreo"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "¿Qué modelo de desarrollo profesional según Marcelo es el más utilizado pero menos valorado?",
+    "options": [
+      "Desarrollo profesional basado en la reflexión",
+      "Cursos de formación tradicionales (centrados en certificados)",
+      "Desarrollo profesional desde la investigación"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "alta",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "Según Imbernón, ¿en qué consiste la 'investigación o indagativo'?",
+    "options": [
+      "En leer libros de ciencia ficción en la biblioteca",
+      "En investigar en y sobre la acción, integrando teoría y práctica en colaboración",
+      "En buscar en Google respuestas para los exámenes"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "alta",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "¿Qué caracteriza a un centro educativo 'Dinámico'?",
+    "options": [
+      "Mantenerse en los éxitos pasados sin cambiar nada",
+      "Armonía entre estabilidad y cambio, trabajo en equipo y autoevaluación",
+      "Cambiar de horario escolar todos los días por sorpresa"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "¿Cuál es el objetivo de los 'recreos cerebrales o neuro-acción'?",
+    "options": [
+      "Dar más tiempo para que los niños jueguen videojuegos",
+      "Oxigenar el cerebro, despertar dopamina y nivelar estados emocionales",
+      "Castigar a los alumnos que no prestaron atención"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué es el 'oficio de alumno' según Perrenoud?",
+    "options": [
+      "Aprender a fabricar pupitres en el taller de la escuela",
+      "Adquirir los saberes y reglas para sobrevivir y funcionar en la organización escolar",
+      "Estudiar solo lo que el alumno quiere sin seguir normas"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Perrenoud"
+  },
+  {
+    "question": "¿Qué técnica permite que todos los alumnos respondan al mismo tiempo en 5 segundos?",
+    "options": [
+      "Examen tradicional de desarrollo largo",
+      "Técnica de los 'Cinco segundos' con hojas de Sí/No",
+      "La técnica de los abrazos colectivos"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "En la evaluación asertiva, se debe buscar que sea:",
+    "options": [
+      "Una herramienta para el desarrollo de la comprensión, no una amenaza",
+      "Un mecanismo para expulsar a los alumnos más lentos",
+      "Un secreto que solo el profesor conoce hasta el final"
+    ],
+    "answer": 0,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Qué significa 'autonomía' en una institución innovadora?",
+    "options": [
+      "No seguir ninguna ley nacional ni reglamento",
+      "La capacidad de recrear y adaptar la normativa externa al contexto propio",
+      "Que cada alumno haga lo que quiera sin profesores"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "¿Qué caracteriza a los 'estudiantes sensoriales'?",
+    "options": [
+      "Les gustan las innovaciones constantes y odian la repetición",
+      "Tienden a aprender hechos, usan métodos establecidos y son prácticos",
+      "Prefieren descubrir posibilidades y relaciones abstractas complejas"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "El 'Efecto Mateo o de tijeras' en los grupos implica que:",
+    "options": [
+      "Todos obtienen la misma nota final",
+      "Los alumnos más motivados aprenden y trabajan mucho, dejando a otros atrás",
+      "El profesor debe usar tijeras para dividir el material de estudio"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "¿Qué es el 'aprendizaje de mantenimiento' (o acumulativo) según Senge?",
+    "options": [
+      "Arreglar los pupitres rotos de la escuela",
+      "Resolver problemas usando métodos habituales sin creatividad",
+      "Enseñar a los niños a limpiar el salón de clase"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "¿Qué es un 'abismo teleológico' mencionado en el texto curricular?",
+    "options": [
+      "La profundidad de los contenidos científicos modernos",
+      "La distancia entre el proyecto educativo ideal (discurso) y la realidad de la práctica",
+      "El tiempo que tarda un alumno en terminar la universidad"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "alta",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿Cuál es el 'Aprendizaje Mejorado por Tecnología' (TEL)?",
+    "options": [
+      "Sustituir a los profesores por robots",
+      "Proporcionar innovaciones socio-técnicas que mejoren la eficiencia y rentabilidad de las prácticas",
+      "Prohibir el uso de libros de papel"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "¿Qué es el 'aprendizaje de mantenimiento' en una organización?",
+    "options": [
+      "Limpiar los baños de la escuela",
+      "Resolver problemas usando métodos habituales (acumulativo) sin creatividad",
+      "Arreglar los ordenadores rotos"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "Según el texto de la UNESCO, el aprendizaje debe ser visto como:",
+    "options": [
+      "Una recepción pasiva de datos",
+      "Una interacción donde el conocimiento se construye entre todos",
+      "Una competencia individual por las notas"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Innovación Educativa - UNESCO"
+  },
+  {
+    "question": "La 'inseguridad lingüística' puede llevar a los jóvenes a:",
+    "options": [
+      "Hablar perfectamente tres idiomas",
+      "El aislamiento en guetos sociales y posiblemente a la violencia",
+      "Ser mejores en matemáticas"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "alta",
+    "fuente": "Diseño, Desarrollo e Innovación del Currículum - Sacristán et al."
+  },
+  {
+    "question": "¿Qué es un 'estudiante reflexivo' según el modelo de Kolb-Honey/Mumford?",
+    "options": [
+      "Alguien que actúa antes de pensar",
+      "Alguien que prefiere pensar en silencio y trabajar solo antes de actuar",
+      "Alguien que nunca piensa en nada"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "baja",
+    "fuente": "Estilos de Aprendizaje y Métodos de Enseñanza - Sáez López"
+  },
+  {
+    "question": "¿Qué recomiendan las neurociencias sobre el uso del error en educación?",
+    "options": [
+      "El error debe evitarse para no afectar la autoestima",
+      "El cerebro aprende más de los errores: activa procesos de revisión y consolidación profunda",
+      "El error solo es útil en matemáticas"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  },
+  {
+    "question": "¿Cuántos años de servicio requiere un maestro interino o titular para alcanzar la 1ra Categoría según el Escalafón?",
+    "options": [
+      "20 años",
+      "25 años",
+      "30 años"
+    ],
+    "answer": 1,
+    "category": "pedagogia",
+    "difficulty": "media",
+    "fuente": "Neurociencia y Neuroaprendizaje - Rotger"
+  }
+]

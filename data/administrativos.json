@@ -1,0 +1,2138 @@
+[
+  {
+    "question": "¿Cuál es la definición exacta de resolución de problemas según el manual de la SEP/UNICEF?",
+    "options": [
+      "La capacidad de delegar dificultades a una autoridad superior para evitar conflictos",
+      "La capacidad de identificar una dificultad y tomar medidas lógicas para encontrar una solución deseada, así como supervisar y evaluar su implementación",
+      "Un proceso estrictamente creativo que ignora las causas para centrarse solo en los resultados futuros"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "En el proceso de resolución de problemas, ¿qué implica 'delimitarlo con precisión'?",
+    "options": [
+      "Ignorar las experiencias previas para no sesgar la solución actual",
+      "Aceptar que cualquier dificultad es inmanejable y buscar soluciones temporales",
+      "Recurrir a lo que sabemos sobre el problema para resolverlo antes de que se vuelva inmanejable"
+    ],
+    "answer": 2,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "¿Qué habilidades se fortalecen paralelamente al desarrollar la resolución de problemas?",
+    "options": [
+      "La memorización mecánica y la obediencia ciega a las reglas del aula",
+      "La creatividad, la toma de decisiones y el pensamiento crítico",
+      "La competitividad individual y la exclusión de alternativas divergentes"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "¿Cuáles son las dos fases principales en las que se dividen los pasos de las lecciones del manual?",
+    "options": [
+      "Precisar el problema; y analizar e implementar soluciones",
+      "Identificar culpables; y aplicar sanciones disciplinarias",
+      "Recabar opiniones externas; y esperar la resolución natural del conflicto"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "¿Qué busca el criterio SAFE en los programas de educación socioemocional?",
+    "options": [
+      "Que las lecciones sean exclusivamente teóricas y dadas por expertos externos",
+      "Que el aprendizaje sea aleatorio, pasivo, general y espontáneo",
+      "Que las lecciones sean secuenciales, activas, focalizadas y explícitas"
+    ],
+    "answer": 2,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "En la técnica de los 'cinco porqués', ¿cuál es el objetivo primordial?",
+    "options": [
+      "Convencer a la otra persona de que su postura es incorrecta mediante la insistencia",
+      "Profundizar sobre la causa raíz del problema y ampliar la perspectiva respecto al mismo",
+      "Enumerar cinco soluciones diferentes para que el estudiante elija la más fácil"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "Durante la generación de soluciones (lluvia de ideas), ¿cuál es la regla de oro?",
+    "options": [
+      "Evaluar cada idea inmediatamente para descartar las que parezcan descabelladas",
+      "No juzgar las ideas al principio y permitir que la creatividad fluya",
+      "Limitarse a tres opciones prácticas para no perder tiempo en el análisis"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "¿Qué es comparar y contrastar en el contexto de elegir una solución?",
+    "options": [
+      "Identificar similitudes entre alternativas (comparar) y enfocar sus diferencias (contrastar) para decidir de forma lógica",
+      "Buscar que todas las soluciones sean idénticas para no generar preferencias",
+      "Elegir la solución más popular entre el grupo sin analizar sus características"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "¿Qué elementos debe incluir una planificación efectiva según la Lección 9?",
+    "options": [
+      "Solo la fecha de inicio y el nombre del responsable del problema",
+      "Un listado de quejas previas y las sanciones aplicadas",
+      "Tareas específicas, responsables, recursos necesarios y un cronograma de implementación"
+    ],
+    "answer": 2,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "¿Cuál es el beneficio de la autonomía desarrollado por la resolución de problemas?",
+    "options": [
+      "Permite que el estudiante ignore las opiniones de los docentes",
+      "Hace a las personas más independientes y capaces de tomar decisiones informadas",
+      "Garantiza que el estudiante nunca más enfrente un conflicto en su vida"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "¿A qué personal se aplica obligatoriamente el Reglamento de Faltas y Sanciones del Magisterio boliviano?",
+    "options": [
+      "Únicamente a los directores de unidades educativas privadas",
+      "Solo al personal docente con más de 20 años de servicio",
+      "A todo el personal comprendido en los artículos 20 y 21 del Reglamento del Escalafón y organismos desconcentrados"
+    ],
+    "answer": 2,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué falta se considera como 'leve' según el Artículo 9?",
+    "options": [
+      "El hostigamiento o represalias contra padres de familia",
+      "El consumo de cigarrillos o productos del tabaco en ambientes escolares",
+      "La extorsión a los alumnos ofreciendo calificaciones"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cuál de estas es una 'falta grave' según la normativa boliviana?",
+    "options": [
+      "La no presentación oportuna de registros o listas de calificación",
+      "La suspensión de labores por cumpleaños del director",
+      "El abandono de funciones hasta cinco días en escuelas urbanas sin autorización"
+    ],
+    "answer": 2,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué conducta constituye una 'falta muy grave' según el Artículo 11?",
+    "options": [
+      "El trato descortés o despótico a los dependientes",
+      "La negligencia en el cuidado del mobiliario escolar",
+      "La suplantación de firmas en documentos oficiales o falsificación de datos"
+    ],
+    "answer": 2,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué sanción corresponde a una falta muy grave?",
+    "options": [
+      "Suspensión de funciones de 15 a 60 días sin goce de haber",
+      "Descuento de uno a cinco días de haber",
+      "Retiro definitivo del ejercicio del Magisterio o destitución del cargo"
+    ],
+    "answer": 2,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Quién tiene la competencia para conocer apelaciones contra fallos de tribunales departamentales?",
+    "options": [
+      "La junta escolar de padres de familia",
+      "El Tribunal Disciplinario Nacional, presidido por el Director General de Educación",
+      "El Director Distrital del municipio donde ocurrió la falta"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿En qué plazo máximo debe remitirse una denuncia al Tribunal Departamental tras ser recibida?",
+    "options": [
+      "24 horas",
+      "48 horas",
+      "5 días hábiles"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cuál es el periodo probatorio estándar en un proceso disciplinario docente?",
+    "options": [
+      "20 días prorrogables por razón de distancia",
+      "10 días fijos sin posibilidad de extensión",
+      "Todo el tiempo que dure la gestión escolar"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "alta",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿En qué plazo debe interponerse el recurso de apelación tras un fallo?",
+    "options": [
+      "24 horas",
+      "48 horas",
+      "Dentro de los tres días siguientes a la notificación"
+    ],
+    "answer": 2,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cuándo procede la suspensión inmediata de un trabajador de la educación antes de probar su culpabilidad?",
+    "options": [
+      "En cualquier caso de denuncia verbal por parte de un padre",
+      "Únicamente en los casos de reincidencia voluntaria en faltas graves (inciso a de faltas muy graves)",
+      "Nunca, ya que la presunción de inocencia es absoluta hasta la sentencia"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "alta",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cómo define la Ley 548 la violencia contra la niñez y adolescencia?",
+    "options": [
+      "Solo como agresiones físicas que dejen marcas visibles de más de 10 días de impedimento",
+      "Acción u omisión que ocasione privaciones, lesiones, daños, sufrimientos o desarrollo deficiente",
+      "Conflictos naturales entre pares que no requieren intervención de adultos"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Ley 548 - Código Niña Niño Adolescente"
+  },
+  {
+    "question": "¿Qué se entiende por violencia psicológica según el Protocolo de Prevención?",
+    "options": [
+      "Actos que buscan desvalorizar y menoscabar la autoestima mediante gritos, insultos o chantajes",
+      "El establecimiento de límites claros y reglas de disciplina en el aula",
+      "La evaluación objetiva del rendimiento académico del estudiante"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "¿Cuál es un indicador de comportamiento de posible violencia sexual en adolescentes?",
+    "options": [
+      "Cumplimiento puntual de todas las tareas escolares",
+      "Participación activa en deportes de contacto físico",
+      "Interés exagerado por conductas sexuales de adultos o conductas sexuales de riesgo"
+    ],
+    "answer": 2,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "¿Qué constituye violencia por omisión o negligencia en el ámbito educativo?",
+    "options": [
+      "No otorgar una calificación perfecta a un estudiante con necesidades especiales",
+      "Inasistencia e impuntualidad de los maestros dejando desatendidos a los estudiantes",
+      "Prohibir el uso de celulares durante las explicaciones de clase"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "En caso de sospecha de abuso sexual, ¿qué acción está terminantemente PROHIBIDA para el docente?",
+    "options": [
+      "Realizar interrogatorios exhaustivos, pedir detalles de signos en lugares no visibles o enfrentar a la víctima con el agresor",
+      "Informar a la dirección de la unidad educativa sobre las señales observadas",
+      "Escuchar activamente el relato espontáneo de la víctima si esta decide hablar"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "¿Cuál es el plazo máximo para denunciar un hecho de violencia ante la DNA u otra autoridad?",
+    "options": [
+      "12 horas",
+      "24 horas de conocido el hecho",
+      "Al finalizar la semana escolar para no interrumpir las clases"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "¿Qué instancia debe realizar obligatoriamente el proceso de contención en casos de violencia sexual?",
+    "options": [
+      "El profesor de educación física o el portero",
+      "Personal capacitado de la Defensoría de la Niñez y Adolescencia (DNA) o SLIM",
+      "Únicamente la madre o el padre, sin intervención externa"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "¿Qué establece el Decreto Supremo 1320 respecto a personal imputado por violencia sexual?",
+    "options": [
+      "Será trasladado a otra unidad educativa mientras dure la investigación",
+      "Será suspendido de sus funciones sin goce de haberes mientras dure el proceso penal",
+      "Recibirá una amonestación verbal y continuará en aula bajo vigilancia"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "DS 1320 - Violencia Sexual"
+  },
+  {
+    "question": "¿Qué es la 'contrarreferencia' en el manejo de casos de violencia?",
+    "options": [
+      "La respuesta de la instancia receptora (DNA, Salud) informando a la escuela sobre las acciones y recomendaciones de seguimiento",
+      "La denuncia que hace el agresor contra el docente que lo reportó",
+      "El proceso de devolver al estudiante a su hogar sin medidas de protección"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "¿Cuál es un factor de riesgo individual para la violencia relacionado con el desarrollo del niño?",
+    "options": [
+      "Tener una buena relación con los abuelos",
+      "Rasgos de hiperactividad o problemas de bajo rendimiento escolar",
+      "Vivir en una zona urbana con acceso a todos los servicios básicos"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Guía de Violencia Intrafamiliar"
+  },
+  {
+    "question": "¿Qué es la 'Modalidad Indirecta' en la educación especial boliviana?",
+    "options": [
+      "Enviar a todos los estudiantes con discapacidad a centros especializados lejos de su comunidad",
+      "La inclusión de personas con discapacidad en el SEP, sensibilizando a la comunidad y brindando apoyo técnico pedagógico",
+      "Un sistema de educación virtual exclusivo para estudiantes con talento extraordinario"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Cuál es el requisito de matriculación para estudiantes con discapacidad según el Reglamento de 2025?",
+    "options": [
+      "Matricularse simultáneamente en el Centro de Educación Especial y en la institución educativa regular con el mismo RUDE",
+      "Presentar un certificado médico de curación total de la discapacidad",
+      "Inscribirse únicamente en el ámbito de Educación Especial por al menos dos años previos"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Qué diferencia de edad se permite para la inscripción de estudiantes con Discapacidad Intelectual en Educación Inicial y Primaria?",
+    "options": [
+      "Máximo 12 meses respecto a sus pares",
+      "Hasta 24 meses respecto a la edad establecida para sus pares, con informe multidisciplinario",
+      "No hay límite de edad, pueden inscribirse en cualquier momento"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Cuál es la relación maestro de apoyo-estudiante recomendada para Discapacidad Visual?",
+    "options": [
+      "Un maestro por cada 20 estudiantes",
+      "Un maestro por cada 15 estudiantes",
+      "Más de 5 estudiantes por ítem completo (promedio 12 horas mensuales individualizadas)"
+    ],
+    "answer": 2,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Qué competencia específica debe tener un maestro de apoyo en el área de Discapacidad Auditiva?",
+    "options": [
+      "Dominio avanzado del sistema Braille y macrotipo",
+      "Alto nivel de conocimiento y manejo de la Lengua de Señas Boliviana (LSB)",
+      "Capacidad de diagnosticar enfermedades neurológicas complejas"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Quiénes son los responsables de la detección de señales de alerta en estudiantes con Talento Extraordinario?",
+    "options": [
+      "Únicamente los psicólogos del Ministerio de Salud",
+      "Las maestras y maestros de aula mediante la Comisión Técnica Pedagógica",
+      "Los padres de familia a través de denuncias públicas"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Qué busca el 'Diseño Plural para los Aprendizajes'?",
+    "options": [
+      "Generar condiciones educativas que alcancen a todos los estudiantes en la mayor medida posible, sin excluir ayudas técnicas",
+      "Crear un currículo paralelo y secreto solo para estudiantes destacados",
+      "Estandarizar la enseñanza para que todos aprendan exactamente al mismo ritmo"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Cuál es la carga horaria individualizada promedio mensual para un maestro de apoyo en Discapacidad Intelectual?",
+    "options": [
+      "12 horas",
+      "8 horas",
+      "4 horas"
+    ],
+    "answer": 2,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Qué derecho garantiza la Ley 223 respecto a los títulos académicos en universidades?",
+    "options": [
+      "Descuento del 50% en el costo del cartón del título",
+      "Extensión gratuita de diplomas académicos y títulos en provisión nacional para personas con discapacidad",
+      "Entrega inmediata del título sin necesidad de aprobar los exámenes finales"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Cómo se define 'Ajustes Razonables' en la Ley 223?",
+    "options": [
+      "Modificaciones necesarias que no impongan una carga desproporcionada para garantizar el ejercicio de derechos",
+      "Cambios obligatorios y costosos que todas las escuelas privadas deben pagar de inmediato",
+      "Reglas de comportamiento que solo se aplican a los estudiantes con discapacidad"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Qué niveles de influencia considera el 'Modelo Ecológico' de prevención de la violencia?",
+    "options": [
+      "Solo el nivel escolar y el nivel ministerial",
+      "Nivel docente, nivel administrativo y nivel del alumnado",
+      "Individual, Relacional, Comunitario y Social"
+    ],
+    "answer": 2,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Qué caracteriza a una 'Escuela Pacífica'?",
+    "options": [
+      "La sinergia de cinco principios: cooperación, comunicación, tolerancia, expresión positiva de emociones y resolución de conflictos",
+      "La ausencia total de conflictos y la prohibición de cualquier discusión entre alumnos",
+      "La aplicación estricta de medidas punitivas y expulsiones inmediatas"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿En qué consiste el 'Clima de Justicia' en un centro educativo?",
+    "options": [
+      "En que el director siempre tenga la razón en todas las disputas",
+      "En el reconocimiento de la legitimidad y equidad de las reglas, aplicadas sin discriminación ni arbitrariedad",
+      "En sancionar de igual manera una falta leve y una falta muy grave para ser equitativos"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Cuál es la diferencia fundamental entre Mediación y Arbitraje?",
+    "options": [
+      "El mediador no tiene poder para imponer un resultado y solo facilita la comunicación; el árbitro decide la solución",
+      "El mediador cobra por sus servicios y el árbitro es un voluntario del centro",
+      "El arbitraje es preventivo y la mediación es punitiva"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Qué propone el concepto de 'Provención' de John Burton?",
+    "options": [
+      "Esperar a que el conflicto estalle para intervenir con fuerza",
+      "Intervenir antes de que el conflicto comience, atacando sus causas estructurales y creando un clima de confianza",
+      "Prohibir cualquier tipo de interacción que pueda generar opiniones divergentes"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Qué es la 'Negociación Razonada' o colaboradora (Método Harvard)?",
+    "options": [
+      "Una táctica para confundir al oponente y lograr que pierda todos sus beneficios",
+      "Buscar soluciones cooperativas del tipo 'yo gano, tú ganas', concentrándose en intereses y no en posiciones",
+      "Un acuerdo donde solo la autoridad escolar decide lo que es mejor para los alumnos"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "En un proceso de mediación escolar, ¿qué fase sigue al 'Análisis de los problemas'?",
+    "options": [
+      "Ejecución de la sanción económica",
+      "Elaboración de opciones posibles de manera colaborativa",
+      "Firma inmediata del contrato sin discusión previa"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Cuál es el objetivo del 'Clima de Pertenencia'?",
+    "options": [
+      "Lograr la cohesión del grupo y que los miembros de la comunidad se identifiquen con las finalidades del centro",
+      "Obligar a los padres a asistir a todas las reuniones bajo pena de multa",
+      "Asegurar que todos los estudiantes vistan el mismo uniforme de forma idéntica"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Qué efecto tiene el 'Efecto Pygmalion' en el clima educativo?",
+    "options": [
+      "Que los alumnos con mejores calificaciones siempre sean los mismos",
+      "Que las expectativas positivas de los docentes sobre el éxito de sus alumnos influyan en que obtengan mejores resultados",
+      "Que el docente ignore los problemas de comportamiento para no estresarse"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Qué busca la revisión curricular con perspectiva de género?",
+    "options": [
+      "Eliminar estereotipos sexistas, visibilizar la aportación de las mujeres y promover el respeto igualitario",
+      "Separar a niños y niñas en aulas distintas para evitar conflictos",
+      "Enseñar materias domésticas exclusivamente a las estudiantes mujeres"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Cuál es el registro sistemático y permanente de los datos profesionales de los maestros en Bolivia?",
+    "options": [
+      "La lista de asistencia diaria de la escuela",
+      "El Escalafón Nacional del Servicio de Educación",
+      "El archivo personal del director distrital"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué se requiere para ingresar en el sector docente fiscal boliviano?",
+    "options": [
+      "Ser boliviano (o extranjero con contrato), acreditar capacidad y tener entre 18 y 50 años",
+      "Tener menos de 18 años y haber cursado primaria",
+      "Ser mayor de 60 años y tener un negocio propio"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Quiénes son los 'maestros interinos'?",
+    "options": [
+      "Aquellos que, careciendo de formación pedagógica regular, ingresan al servicio por emergencia o falta de personal capacitado",
+      "Docentes con doctorado que solo trabajan media jornada",
+      "Estudiantes de secundaria que ayudan en las tareas de aula"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿A cuántos puntos de mérito equivale el título de 'Doctor en Pedagogía'?",
+    "options": [
+      "5 puntos",
+      "10 puntos",
+      "20 puntos"
+    ],
+    "answer": 2,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué puntaje se otorga por la alfabetización voluntaria de cada 10 sujetos?",
+    "options": [
+      "1 punto",
+      "5 puntos (hasta un máximo de 20)",
+      "50 puntos acumulables sin límite"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Cuántos puntos de demérito se asignan por el uso de castigos corporales o vejaciones graves?",
+    "options": [
+      "De 1 a 5 puntos",
+      "De 5 a 10 puntos",
+      "De 1 a 20 puntos"
+    ],
+    "answer": 2,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué porcentaje de bonificación sobre el haber básico corresponde a la '1ª Categoría'?",
+    "options": [
+      "30%",
+      "75%",
+      "100%"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿A qué edad deben acogerse obligatoriamente a la jubilación los maestros en Bolivia?",
+    "options": [
+      "50 años",
+      "55 años",
+      "60 años"
+    ],
+    "answer": 2,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Quién integra la Comisión Nacional del Escalafón?",
+    "options": [
+      "Jefe de Estadística, Jefe del Escalafón y un delegado de la Federación de Maestros",
+      "El Ministro de Economía y tres directores de bancos privados",
+      "Cinco padres de familia elegidos por sorteo nacional"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Cuántos años de servicio requiere un maestro normalista para ascender a la categoría superior por antigüedad?",
+    "options": [
+      "Cada 2 años",
+      "Cada 5 años",
+      "Cada 10 años"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "Si un docente observa que un estudiante tiene moretones en brazos pero el niño dice que 'se cayó', ¿qué debe hacer?",
+    "options": [
+      "Aceptar la explicación del niño para no meterse en problemas familiares",
+      "Considerarlo un indicio de posible violencia, registrarlo e informar a la dirección para derivar a la DNA",
+      "Confrontar al padre en la puerta de la escuela gritándole"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "En una reunión de 'contención', si la víctima llora desconsoladamente, ¿qué es lo más adecuado?",
+    "options": [
+      "Abrazarla fuertemente para que sienta afecto físico inmediato",
+      "Brindar apoyo verbal, escuchar sin interrumpir y respetar si desea hablar o no, evitando contacto físico invasivo",
+      "Decirle que 'no es para tanto' y que se calme para seguir la clase"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "¿Cuál es la responsabilidad de los porteros según el Protocolo de Violencia?",
+    "options": [
+      "Vigilar puertas, impedir el ingreso de extraños y reportar riesgos, sin delegar sus funciones a terceros",
+      "Impartir clases de disciplina cuando el maestro falta",
+      "Cobrar multas a los estudiantes que llegan tarde"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "¿Puede un maestro comunicarse individualmente con un alumno por WhatsApp para fines no pedagógicos?",
+    "options": [
+      "Sí, para fortalecer el 'bonding' o lazo afectivo",
+      "No, está prohibido; las comunicaciones deben ser vía dirección o con los padres",
+      "Solo si el alumno es mayor de 15 años"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "¿Qué debe hacer el director si el agresor de un estudiante es un familiar cercano?",
+    "options": [
+      "Llamar al familiar para que venga a la escuela a 'arreglar' el asunto con el niño",
+      "Denunciar a la DNA y evitar informar al agresor para proteger la integridad de la víctima",
+      "Ignorar el caso ya que la violencia intrafamiliar es un asunto privado del hogar"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "En la valoración del riesgo, ¿qué se considera 'Riesgo Alto'?",
+    "options": [
+      "Una falta de ortografía repetida en los cuadernos",
+      "Violencia sexual, riesgo vital o acceso directo del agresor a la víctima",
+      "Que el estudiante no traiga el uniforme completo un lunes"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Guía de Violencia Intrafamiliar"
+  },
+  {
+    "question": "¿Qué es la 'Inamovilidad Docente' en Bolivia?",
+    "options": [
+      "Que un maestro nunca puede ser cambiado de aula ni siquiera si él lo pide",
+      "Que no pueden ser destituidos ni suspendidos sin proceso previo y sentencia por actos inmorales o delictivos",
+      "Que los maestros deben permanecer sentados durante toda la jornada escolar"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Cuál es el objetivo del 'Rótulo Observado' en el RDA?",
+    "options": [
+      "Identificar a los maestros que necesitan anteojos",
+      "Registrar preventivamente o definitivamente a personal con procesos por violencia contra estudiantes",
+      "Premiar a los docentes con mejores calificaciones en sus exámenes"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Protocolo y Registro de Rótulos RM 0864/2019"
+  },
+  {
+    "question": "Si se detecta violencia física 'leve' que no constituye delito, ¿qué acción administrativa toma el director?",
+    "options": [
+      "Amonestar por escrito al docente e informarle sobre alternativas para el manejo del estrés",
+      "Expulsar al docente de forma inmediata sin derecho a defensa",
+      "Ignorar el reporte si el docente es su amigo personal"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "¿Quién garantiza que el estudiante víctima continúe su educación durante un proceso judicial?",
+    "options": [
+      "El tribunal de justicia ordinaria exclusivamente",
+      "El director de la unidad educativa, realizando adaptaciones curriculares si hay inasistencias",
+      "El portero de la escuela mediante clases particulares nocturnas"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "¿Qué significa 'Interculturalidad para Vivir Bien'?",
+    "options": [
+      "Que todas las culturas deben abandonar sus tradiciones para seguir una sola norma global",
+      "Convivencia comunitaria sin asimetrías de poder, en equilibrio con los demás y la naturaleza",
+      "Aprender idiomas extranjeros para viajar fuera del país"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Ley 070 - Principios"
+  },
+  {
+    "question": "¿Cuál es la función del 'Equipo Multidisciplinario' en educación especial?",
+    "options": [
+      "Organizar eventos deportivos y festivales de danza",
+      "Realizar la evaluación integral (psicológica, pedagógica) para determinar el recorrido educativo más pertinente",
+      "Supervisar que los maestros lleguen temprano a la unidad educativa"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Qué discapacidad se define por 'deficiencias en el sistema nervioso central que afectan la inteligencia y conducta adaptativa'?",
+    "options": [
+      "Discapacidad Física-Motora",
+      "Discapacidad Intelectual",
+      "Discapacidad Auditiva"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Qué busca el principio de 'Prioridad Absoluta' en la niñez?",
+    "options": [
+      "Preeminencia de derechos y primacía en recibir protección y socorro en cualquier circunstancia",
+      "Que los niños siempre sean los primeros en la fila del almuerzo",
+      "Que los docentes no tengan derechos frente a los reclamos de los niños"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Ley 548 - Código Niña Niño Adolescente"
+  },
+  {
+    "question": "¿Qué es la 'Comunicación Alternativa y Aumentativa'?",
+    "options": [
+      "Hablar más fuerte para que los estudiantes escuchen mejor",
+      "Sistemas lingüísticos (como LSB o Braille) que facilitan el aprendizaje de estudiantes con discapacidad",
+      "Usar altavoces en todos los pasillos de la escuela"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿A cuántas horas semanales puede acumular un docente de 1ª Categoría en secundaria?",
+    "options": [
+      "Hasta 4 horas",
+      "Hasta 10 horas semanales además de su cargo principal",
+      "No se permite ninguna acumulación de horas"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué falta comete un docente que utiliza a sus alumnos para servicio doméstico (variante 2)?",
+    "options": [
+      "Falta leve (según Art. 9, inciso g)",
+      "Falta muy grave con destitución inmediata",
+      "No es una falta, es parte de la formación técnica"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué plazo tiene el tribunal de apelación para confirmar o revocar un fallo disciplinario?",
+    "options": [
+      "24 horas",
+      "5 días",
+      "15 días desde la recepción de la apelación"
+    ],
+    "answer": 2,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cuál es la pena máxima por 'Infanticidio' en Bolivia (según Ley 548)?",
+    "options": [
+      "15 años",
+      "20 años",
+      "30 años sin derecho a indulto"
+    ],
+    "answer": 2,
+    "category": "administrativos",
+    "difficulty": "alta",
+    "fuente": "Ley 548 - Código Niña Niño Adolescente"
+  },
+  {
+    "question": "¿Qué es el 'Hostigamiento' en el ámbito escolar según las faltas graves?",
+    "options": [
+      "Pedir que el estudiante entregue su tarea a tiempo",
+      "Represalias contra alumnos por reclamaciones justificadas de sus padres",
+      "Organizar juegos durante el recreo"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué significa 'Despersonalizar la disputa' en mediación?",
+    "options": [
+      "Separar a las personas del problema para no atacar la dignidad individual",
+      "Tratar a todos como si fueran robots sin sentimientos",
+      "Olvidar los nombres de los implicados para que no haya registro"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Qué es la 'Tolerancia Cero' en programas de intervención?",
+    "options": [
+      "Aceptar cualquier comportamiento siempre que no haya sangre",
+      "Hacer saber que cualquier acto de indisciplina conlleva una consecuencia inmediata",
+      "No permitir que nadie hable durante las reuniones de maestros"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Cuál es un beneficio de la 'Resiliencia' según el manual de convivencia?",
+    "options": [
+      "Capacidad de sobreponerse con éxito a la adversidad y desarrollar competencia social pese al estrés",
+      "Aprender a golpear más fuerte para que nadie te moleste",
+      "Olvidar todo lo aprendido para empezar de cero cada día"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Qué puntaje se resta (demérito) por 'Instigación inmoral a los alumnos'?",
+    "options": [
+      "1 a 5 puntos",
+      "1 a 15 puntos",
+      "Resta automática de 100 puntos"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "alta",
+    "fuente": "Reglamento del Escalafón Nacional DS 4688"
+  },
+  {
+    "question": "¿Qué es el 'Apercibimiento' en presencia de alumnos?",
+    "options": [
+      "Una falta grave que menoscaba la autoridad o dignidad del subordinado frente a los estudiantes",
+      "Un premio por puntualidad",
+      "Una técnica de enseñanza avanzada para motivar al grupo"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué plazo tiene la dirección para reportar un hecho a la Distrital (Ruta 3)?",
+    "options": [
+      "24 horas",
+      "Máximo 48 horas",
+      "Al finalizar el mes calendario"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "¿Qué documento es vital para proyectar el recorrido educativo de un estudiante con discapacidad intelectual?",
+    "options": [
+      "Su acta de bautismo",
+      "El Informe de Evaluación Integral realizado por equipos multidisciplinarios",
+      "Una carta de recomendación de su vecino"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Qué es el 'Etnocentrismo' según los valores a cuestionar?",
+    "options": [
+      "Respetar todas las razas por igual",
+      "Considerar la cultura propia como superior a las demás",
+      "Aprender sobre la historia de otros países"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Cuál es el fin primordial de las 'Escuelas Seguras'?",
+    "options": [
+      "Promover el aprendizaje, la conducta social apropiada y la participación de la comunidad",
+      "Instalar cercas eléctricas en todo el perímetro escolar",
+      "Contratar guardias de seguridad armados para las aulas"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿En qué consiste la 'Escolarización de las Emociones' según Goleman?",
+    "options": [
+      "En dar clases de llanto y risa obligatorias",
+      "El aprendizaje de habilidades sociales, comunicativas y control emocional",
+      "En que los maestros pongan notas según el humor del alumno"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Qué falta constituye el 'Alquiler de máquinas de la escuela para fines particulares'?",
+    "options": [
+      "Falta grave (Artículo 10, inciso r)",
+      "Falta leve",
+      "No es falta si el dinero se usa para comprar tizas"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cuántos días de haber se pueden descontar por una falta leve?",
+    "options": [
+      "Hasta 15 días",
+      "De uno a cinco días",
+      "El sueldo de todo un mes"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué es la 'Violencia Estructural'?",
+    "options": [
+      "Un golpe dado con una viga de construcción",
+      "Aquella generada por la propia organización escolar que deteriora relaciones e impone autoridad arbitraria",
+      "La que ocurre solo durante los desastres naturales"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Qué técnica ayuda a los estudiantes a reflexionar sobre una experiencia identificando lo bueno, lo malo y lo interesante?",
+    "options": [
+      "El examen de opción múltiple con castigos",
+      "La herramienta BMI (Bueno, Malo e Interesante)",
+      "La copia de 100 veces una frase de arrepentimiento"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "¿Cuál es el objetivo final de enseñar resolución de problemas en secundaria?",
+    "options": [
+      "Fortalecer la habilidad para enfrentar dificultades, impulsar logros académicos y bienestar integral",
+      "Que los estudiantes aprendan a ganar todas las discusiones",
+      "Evitar que los docentes tengan que trabajar en la disciplina del aula"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "¿Qué dimensión de las habilidades transferibles de UNICEF incluye específicamente la negociación y la cooperación?",
+    "options": [
+      "Dimensión cognitiva",
+      "Dimensión instrumental",
+      "Dimensión social"
+    ],
+    "answer": 2,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "Según el manual, ¿qué es un 'resultado óptimo' en la resolución de problemas?",
+    "options": [
+      "La aceptación pasiva de la dificultad",
+      "La delegación de la solución a un tercero",
+      "La eliminación total del problema"
+    ],
+    "answer": 2,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "¿Cuál es el objetivo específico de la Lección 7 del manual?",
+    "options": [
+      "Generar 10 soluciones por minuto",
+      "Evaluar la importancia de las ventajas y desventajas considerando opiniones, valores y necesidades",
+      "Comparar figuras geométricas para entender el contraste"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "¿Qué herramienta se utiliza específicamente en la Lección 8 para elegir la mejor solución?",
+    "options": [
+      "El diagrama de los cinco porqués",
+      "Un organizador gráfico para comparar similitudes y contrastar diferencias",
+      "La técnica de lluvia de ideas sin juicios"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "¿Qué característica define la fase 'Focalizada' del criterio SAFE?",
+    "options": [
+      "El aprendizaje es aleatorio y general",
+      "Cada lección se enfoca en abordar un objetivo particular y define conceptos clave",
+      "La lección debe durar exactamente 50 minutos sin interrupciones"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "En el diagnóstico de habilidades, ¿qué rango de puntaje indica que un estudiante tiene un nivel 'Medio' de habilidad?",
+    "options": [
+      "15 a 29 puntos",
+      "30 a 44 puntos",
+      "45 a 60 puntos"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "¿Qué sugiere el manual si una lección está tomando más tiempo del previsto por el interés de los estudiantes?",
+    "options": [
+      "Cortarla inmediatamente para cumplir el cronograma",
+      "Evitar concluir de manera apresurada, terminar en otro momento y alentar discusiones profundas",
+      "Ignorar las preguntas de los alumnos para avanzar más rápido"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "¿Cuál es el primer paso de la secuencia lógica de cinco pasos para resolver un problema presentada en la Lección 10?",
+    "options": [
+      "Analizar las causas raíz",
+      "Identificar el problema",
+      "Generar soluciones creativas"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "¿Qué significa 'Planificar' según el concepto esencial de la Lección 9?",
+    "options": [
+      "Esperar a que la solución funcione sola",
+      "Definir una serie de pasos, asignar responsables, prever recursos y establecer un cronograma",
+      "Evaluar los resultados después de que el problema ya se resolvió"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "¿Cuál es la función del paso 'Comparar' en la toma de decisiones?",
+    "options": [
+      "Identificar similitudes entre dos o más elementos",
+      "Enfocarse exclusivamente en lo que hace diferentes a las opciones",
+      "Descartar todas las opciones excepto la más barata"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "¿Qué autor es citado en las sugerencias para implementar el manual respecto a que 'enseñamos lo que somos'?",
+    "options": [
+      "Michael Ende",
+      "Palmer Parker",
+      "John Burton"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "alta",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "¿En qué campo formativo del Plan de Estudios de la SEP se alinea este manual?",
+    "options": [
+      "Saberes y Pensamiento Científico",
+      "De lo Humano y lo Comunitario",
+      "Ética, Naturaleza y Sociedades"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "alta",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "¿Cuál es el objetivo primordial de la técnica BMI mencionada en el manual?",
+    "options": [
+      "Medir el índice de masa corporal de los alumnos",
+      "Ayudar a reflexionar sobre una experiencia identificando lo bueno, lo malo y lo interesante",
+      "Comparar presupuestos para un puesto de comida"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "¿Qué se debe hacer antes de implementar la primera lección del manual?",
+    "options": [
+      "Aplicar el Diagnóstico de habilidades (Pre)",
+      "Realizar la Revisión final de aprendizajes",
+      "Organizar una asamblea de padres de familia"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "¿Qué implica que el aprendizaje sea 'Activo' bajo el criterio SAFE?",
+    "options": [
+      "Leer el manual en silencio durante toda la clase",
+      "Promover la práctica mediante actividades lúdicas, juegos de roles y diálogos",
+      "Escuchar la explicación magistral del docente sin intervenir"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Manual de Resolución de Problemas - SEP/UNICEF"
+  },
+  {
+    "question": "¿Cómo define la Guía la 'Violencia por Supresión'?",
+    "options": [
+      "Un golpe directo contra la integridad física",
+      "El acto de omitir o quitar condiciones necesarias para el desarrollo, como no proveer estímulos o impedir la asistencia a la escuela",
+      "El uso de insultos y burlas constantes"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Guía de Violencia Intrafamiliar"
+  },
+  {
+    "question": "Según el modelo ecológico, ¿qué nivel examina los factores sociales generales como el clima de aceptación de la violencia?",
+    "options": [
+      "Nivel Comunitario",
+      "Nivel Social",
+      "Nivel Relacional"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Guía de Violencia Intrafamiliar"
+  },
+  {
+    "question": "¿Cuál es una señal de violencia en el área cognitiva para un adolescente?",
+    "options": [
+      "Aumento súbito del apetito",
+      "Recuerdos recurrentes, involuntarios y angustiantes sobre lo ocurrido",
+      "Exceso de energía y participación en clase"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Guía de Violencia Intrafamiliar"
+  },
+  {
+    "question": "¿Qué constituye un 'Factor de Riesgo Familiar' según la Tabla 3 de la guía?",
+    "options": [
+      "Rasgos de hiperactividad en el niño",
+      "Prácticas de disciplina violentas o padres con baja autoestima e inseguridad",
+      "Falta de acceso a servicios sociales en zonas rurales"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Guía de Violencia Intrafamiliar"
+  },
+  {
+    "question": "¿Qué acción se recomienda si el riesgo de violencia es valorado como 'Bajo'?",
+    "options": [
+      "Apoyar a la familia con información sobre disciplina positiva y habilidades parentales",
+      "Denunciar penalmente de forma inmediata al padre",
+      "Suspender al estudiante de sus clases por seguridad"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Guía de Violencia Intrafamiliar"
+  },
+  {
+    "question": "¿Qué instancia boliviana ofrece apoyo psico-emocional gratuito a través de la línea 800113040?",
+    "options": [
+      "FELCV",
+      "Familia Segura",
+      "SEDEGES"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Guía de Violencia Intrafamiliar"
+  },
+  {
+    "question": "¿Cuál es la pena máxima por el delito de 'Violación de infante, niña, niño o adolescente' en Bolivia?",
+    "options": [
+      "15 a 20 años",
+      "20 a 25 años (hasta 30 años sin indulto con agravantes)",
+      "10 años fijos"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "alta",
+    "fuente": "Código Penal Boliviano"
+  },
+  {
+    "question": "¿Qué define al 'Abuso Sexual' en el Código Penal boliviano frente a la violación?",
+    "options": [
+      "Actos sexuales no constitutivos de penetración o acceso carnal",
+      "Actos que siempre implican penetración con objetos",
+      "Delitos que solo ocurren entre adultos"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "alta",
+    "fuente": "Código Penal Boliviano"
+  },
+  {
+    "question": "En la valoración del riesgo de maltrato físico, ¿cuándo se considera 'Riesgo Medio'?",
+    "options": [
+      "Uso eventual de fuerza que no genera lesiones",
+      "Uso frecuente de fuerza física que ocasiona lesiones pero no pone en riesgo la vida",
+      "Uso de armas que ponen en riesgo vital al estudiante"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Guía de Violencia Intrafamiliar"
+  },
+  {
+    "question": "¿Qué es la 'Somatización' en el contexto de indicadores de violencia (variante 2)?",
+    "options": [
+      "Síntomas físicos (dolores de cabeza, mareos) que no tienen causa médica y se originan en una condición psicológica",
+      "La curación espontánea de heridas físicas",
+      "El acto de fingir una enfermedad para no ir a la escuela"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Guía de Violencia Intrafamiliar"
+  },
+  {
+    "question": "¿Qué debe hacer un docente si tiene una limitación personal para atender un caso de violencia?",
+    "options": [
+      "Forzarse a atender el caso para demostrar profesionalismo",
+      "Traspasar el caso a quien pueda atenderlo de manera objetiva, priorizando el interés superior del niño",
+      "Ignorar la situación para no revivir su propio trauma"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "¿Cuál es el plazo máximo para formalizar una denuncia de violencia sexual a través de una Querella por parte de los abogados defensores?",
+    "options": [
+      "24 horas después de la denuncia inicial",
+      "72 horas después de la denuncia ante autoridad competente",
+      "15 días hábiles"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "alta",
+    "fuente": "Protocolo y Registro de Rótulos RM 0864/2019"
+  },
+  {
+    "question": "¿Qué agravante suma 5 años a la pena de violación según el Art. 310 del Código Penal?",
+    "options": [
+      "Que el autor esté encargado de la educación de la víctima",
+      "Que el hecho ocurra en un día festivo",
+      "Que el agresor no tenga antecedentes penales previos"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "alta",
+    "fuente": "Código Penal Boliviano"
+  },
+  {
+    "question": "¿Qué busca el principio de 'Interés Superior de la Niña, Niño o Adolescente'?",
+    "options": [
+      "Priorizar la reputación de la unidad educativa",
+      "Garantizar la preeminencia de sus derechos y su protección por encima de cualquier otro interés",
+      "Dar siempre la razón al niño aunque mienta"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Ley 548 - Código Niña Niño Adolescente"
+  },
+  {
+    "question": "¿Cómo se manifiesta la violencia por negligencia en el ámbito de la salud?",
+    "options": [
+      "Restringir atenciones médicas necesarias o tratamientos psicológicos requeridos",
+      "Llevar al niño al médico cada vez que estornuda",
+      "Permitir que el niño elija sus propias medicinas"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Guía de Violencia Intrafamiliar"
+  },
+  {
+    "question": "¿Qué falta comete un docente que organiza una fiesta con bebidas alcohólicas en la escuela?",
+    "options": [
+      "Falta leve",
+      "Falta grave",
+      "Falta muy grave"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cuál es la sanción por reincidencia voluntaria en faltas leves?",
+    "options": [
+      "Amonestación escrita",
+      "Se considera falta grave y se sanciona como tal",
+      "Retiro definitivo inmediato"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué constituye la falta grave tipificada en el inciso 'k' del Artículo 10?",
+    "options": [
+      "El apercibimiento u observación grave a un inferior en presencia de maestros o alumnos que menoscabe su dignidad",
+      "La suplantación de firmas en documentos",
+      "La inasistencia a desfiles cívicos"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "alta",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿A qué falta corresponde 'no rendir cuentas de dineros recaudados por rifas o kermesses'?",
+    "options": [
+      "Falta leve",
+      "Falta grave",
+      "Falta muy grave"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué autoridad preside el Tribunal Disciplinario Nacional?",
+    "options": [
+      "El Director General de Educación",
+      "El Ministro de Justicia",
+      "Un representante de los padres de familia"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Quién designa al Presidente de un Tribunal Disciplinario Departamental?",
+    "options": [
+      "El Director Departamental de Educación en corresponsabilidad con la Federación de Maestros",
+      "El alcalde municipal",
+      "El Consejo Educativo de Pueblos Originarios"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cuál es el término para que el imputado presente su apelación tras el fallo?",
+    "options": [
+      "24 horas",
+      "3 días hábiles",
+      "5 días hábiles"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué sucede con una sanción impuesta sin cumplir las normas procesales del reglamento?",
+    "options": [
+      "Sigue vigente por principio de autoridad",
+      "Se tendrá por inexistente",
+      "Se reduce a la mitad automáticamente"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "alta",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué falta es 'la deserción elevada de alumnos causada por la ineptitud o malos tratos del maestro'?",
+    "options": [
+      "Falta leve",
+      "Falta grave",
+      "Falta muy grave"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cuál es el plazo para que la autoridad administrativa ejecute un fallo disciplinario tras recibir la Resolución Ministerial?",
+    "options": [
+      "Inmediatamente",
+      "Dentro de los tres días",
+      "Al mes siguiente"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué falta constituye la 'usurpación de funciones' (variante 2)?",
+    "options": [
+      "Falta leve",
+      "Falta grave",
+      "Falta muy grave"
+    ],
+    "answer": 2,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cuántos miembros componen un tribunal disciplinario y cuáles son sus cargos?",
+    "options": [
+      "Tres: un Presidente, un Fiscal Promotor y un Secretario-Actuario",
+      "Dos: un Juez y un testigo",
+      "Cinco: representantes de todos los estamentos escolares"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué requisito deben cumplir los miembros de los tribunales respecto a los encauzados?",
+    "options": [
+      "Deben ser de menor jerarquía para evitar favoritismos",
+      "Deben ser de igual o superior jerarquía a la de los encauzados",
+      "Deben ser ajenos al sector educativo fiscal"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "alta",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Cuándo procede la excusa o recusación de un miembro del tribunal?",
+    "options": [
+      "Cuando exista parentesco consanguíneo hasta el cuarto grado o vínculo espiritual",
+      "Cuando el miembro del tribunal no tenga el título de abogado",
+      "Siempre que el acusado lo solicite sin necesidad de prueba"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "alta",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué falta es 'la presentación en el centro de trabajo en estado de ebriedad'?",
+    "options": [
+      "Falta leve",
+      "Falta grave",
+      "Falta muy grave"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Reglamento de Faltas y Sanciones RS 212414"
+  },
+  {
+    "question": "¿Qué documento es imprescindible para que un estudiante con Discapacidad Intelectual curse Educación Regular?",
+    "options": [
+      "Carnet de discapacidad vigente únicamente",
+      "Informe de Evaluación Integral realizado por Equipos Multidisciplinarios",
+      "Una carta de compromiso de los padres"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Cuál es la relación de estudiantes por ítem completo para un maestro de apoyo en Discapacidad Auditiva?",
+    "options": [
+      "Más de 4 estudiantes",
+      "Exactamente 10 estudiantes",
+      "No se define una cantidad"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Qué carga horaria individualizada promedio mensual corresponde a un maestro de apoyo en Discapacidad Visual?",
+    "options": [
+      "4 horas",
+      "8 horas",
+      "12 horas"
+    ],
+    "answer": 2,
+    "category": "administrativos",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "En el área de Talento Extraordinario, ¿cuál es la relación de estudiantes por ítem completo?",
+    "options": [
+      "Más de 5 estudiantes",
+      "Más de 15 estudiantes",
+      "No aplica carga horaria"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿A qué se refiere el término 'Tiflología' mencionado en el perfil del maestro de apoyo visual?",
+    "options": [
+      "El estudio y técnicas aplicables a la educación de personas ciegas o con baja visión",
+      "El uso de lenguajes de señas avanzados",
+      "La reparación de audífonos medicados"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Qué instancia es responsable de la detección temprana de señales de alerta en estudiantes de nivel inicial y primaria?",
+    "options": [
+      "El Centro de Salud local",
+      "Las maestras y maestros de aula",
+      "Únicamente los psicólogos del Centro de Educación Especial"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Qué sucede con el RUDE de un estudiante que se inscribe simultáneamente en Educación Especial y Regular?",
+    "options": [
+      "Se mantiene el mismo Código de Registro Único de Estudiante",
+      "Se le asignan dos códigos diferentes para cada subsistema",
+      "El código de Educación Especial anula al de Educación Regular"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "alta",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "¿Cuál es la finalidad principal del 'Diseño Plural para los Aprendizajes' (variante 2)?",
+    "options": [
+      "Separar a los estudiantes por niveles de inteligencia",
+      "Generar condiciones educativas que alcancen a todos en la mayor medida posible basándose en la inclusión",
+      "Crear exámenes específicos para estudiantes con discapacidad"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Educación Inclusiva RM 0069/2025"
+  },
+  {
+    "question": "Según la Ley 223, ¿qué se entiende por 'Grado de Discapacidad muy Grave'?",
+    "options": [
+      "Personas con dificultades leves para la vida diaria",
+      "Personas que son independientes en el autocuidado pero no en lo laboral",
+      "Personas que tienen imposibilitada la realización de actividades de la vida diaria y requieren asistencia permanente"
+    ],
+    "answer": 2,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Qué beneficio garantiza la Ley 223 respecto a la vivienda?",
+    "options": [
+      "Entrega de casas gratuitas a todos los discapacitados",
+      "Derecho a programas especiales de vivienda digna con un porcentaje reservado del presupuesto de vivienda social",
+      "Descuento del 90% en alquileres privados"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Qué derecho político reconoce el Art. 18 de la Ley 223 para el momento de votar?",
+    "options": [
+      "Votar por internet desde su casa",
+      "Ingresar al recinto de votación acompañados de una persona de confianza de su elección",
+      "No estar obligados a votar nunca"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Qué establece la Ley 223 sobre la inamovilidad laboral (variante 2)?",
+    "options": [
+      "Se garantiza a las personas con discapacidad, cónyuges, padres o tutores de hijos con discapacidad",
+      "Solo se aplica si la persona trabaja en el sector público",
+      "Solo dura los primeros dos años de trabajo"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Cómo se define 'Deficiencia' según el Artículo 5 de la Ley 223?",
+    "options": [
+      "La falta de dinero para pagar la escuela",
+      "Problemas en las funciones fisiológicas o estructuras corporales, pérdida o anomalía respecto a la norma",
+      "La incapacidad de aprender matemáticas avanzadas"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Ley 223 - Personas con Discapacidad"
+  },
+  {
+    "question": "¿Qué es el 'Clima de Seguridad' según la guía de convivencia escolar?",
+    "options": [
+      "El orden y tranquilidad necesarios para el proceso de enseñanza-aprendizaje, reduciendo riesgos de maltrato",
+      "La presencia de policías en la puerta de la escuela",
+      "El uso de uniformes blindados para los alumnos"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Qué define al 'Clima de Justicia' escolar (variante 2)?",
+    "options": [
+      "Que los alumnos sean castigados siempre con rigor",
+      "La legitimidad y equidad de las reglas, aplicadas sin arbitrariedad y valorando el mérito individual",
+      "Que no existan reglas ni normas en el centro"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "En la mediación escolar, ¿qué significa que el mediador sea 'Neutral'?",
+    "options": [
+      "Que no le importe lo que pase en el conflicto",
+      "Que no tiene poder para imponer resultados y mantiene una posición imparcial en las cuestiones éticas",
+      "Que siempre debe dar la razón a la víctima"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Cuál es la primera fase del proceso mediador según la guía de convivencia?",
+    "options": [
+      "Colaboración inicial (acuerdo previo de las partes para colaborar)",
+      "Firma del contrato final",
+      "Castigo preventivo de los implicados"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Qué propone el método de 'Negociación Razonada' de Harvard (variante 2)?",
+    "options": [
+      "Ganar a toda costa usando la fuerza",
+      "Buscar soluciones cooperativas 'yo gano - tú ganas' centrándose en intereses y no en posiciones",
+      "Dividir el problema a la mitad aunque nadie quede conforme"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Qué es el 'Efecto Pygmalion' mencionado en el clima escolar (variante 2)?",
+    "options": [
+      "La influencia de las expectativas positivas del docente sobre el éxito académico de sus alumnos",
+      "El miedo de los alumnos a los exámenes orales",
+      "La tendencia de los directores a actuar como reyes"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Qué caracteriza a los 'Conflictos Intratables' según Mitchell?",
+    "options": [
+      "Que se resuelven en menos de 24 horas",
+      "Que son de gran violencia, larga duración y requieren paciencia y procesos interactivos",
+      "Que no tienen ninguna solución posible"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "alta",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Cuál es el fin de la etapa de 'Análisis de los problemas' en la mediación?",
+    "options": [
+      "Recoger hechos, identificar necesidades de las partes y determinar prioridades",
+      "Elegir inmediatamente la solución más barata",
+      "Buscar culpables para aplicar sanciones administrativas"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Qué es la 'Provención' del conflicto (variante 2)?",
+    "options": [
+      "El castigo preventivo antes de que el niño hable",
+      "Intervenir antes de que el conflicto estalle, eliminando causas y mejorando la comunicación",
+      "Prohibir que los alumnos se miren a los ojos"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Qué diferencia a la 'Conciliación' de la 'Mediación'?",
+    "options": [
+      "El conciliador tiene una intervención más activa y propone soluciones posibles; el mediador solo facilita el proceso",
+      "La conciliación es obligatoria y la mediación es voluntaria",
+      "El mediador siempre es un juez y el conciliador es un docente"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Qué es el 'Clima de Pertenencia' (variante 2)?",
+    "options": [
+      "El grado de cohesión y adhesión de los miembros al proyecto educativo del centro",
+      "El derecho de los alumnos a ser dueños de los pupitres",
+      "La obligación de vivir cerca de la escuela"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Qué principio de la 'Escuela Pacífica' busca la expresión positiva de las emociones?",
+    "options": [
+      "El principio de competitividad",
+      "La escolarización de las emociones (Goleman)",
+      "El principio de silencio absoluto en el aula"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿A qué se refiere la 'Violencia Estructural' en la escuela (variante 2)?",
+    "options": [
+      "A la caída de techos por falta de mantenimiento",
+      "A la organización escolar que deteriora relaciones e impone autoridad de forma arbitraria",
+      "Al maltrato dado por el personal de limpieza"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "En una negociación razonada, ¿qué se debe hacer con la 'Posición'?",
+    "options": [
+      "Mantenerla firme hasta que el otro ceda",
+      "Separarla de las personas y concentrarse en los intereses y necesidades subyacentes",
+      "Cambiarla cada cinco minutos para confundir al rival"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "¿Qué busca la 'Fase de Generalización' en la planificación de la convivencia?",
+    "options": [
+      "Continuar la aplicación del proyecto en cursos posteriores y compartir resultados con otros centros",
+      "Sancionar a todos los alumnos por igual sin distinción",
+      "Lograr que todos los docentes piensen exactamente lo mismo"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Convivencia Escolar y Resolución Pacífica de Conflictos"
+  },
+  {
+    "question": "En la Ruta 1 (Violencia Física/Psicológica), ¿qué sucede si el agresor es el Director de la escuela?",
+    "options": [
+      "Se debe informar al mismo Director para que se auto-investigue",
+      "Se comunica directamente a la Dirección Distrital Educativa y a la DNA",
+      "Se espera a la asamblea de fin de año"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "¿Qué es el 'Rótulo Observado Preventivo - Medida Cautelar' (variante 2)?",
+    "options": [
+      "Una marca en el cuaderno del alumno mal portado",
+      "Registro en el RDA por Imputación Formal en casos de violencia sexual emitida por la Fiscalía",
+      "Una sanción definitiva que retira al docente de la carrera"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "alta",
+    "fuente": "Protocolo y Registro de Rótulos RM 0864/2019"
+  },
+  {
+    "question": "¿Cuál es el plazo máximo para que un docente o administrativo denuncie un hecho de violencia sexual conocido?",
+    "options": [
+      "12 horas",
+      "24 horas",
+      "48 horas"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "¿Qué medida se aplica a un personal imputado formalmente por violencia sexual según el DS 1320 (variante 2)?",
+    "options": [
+      "Suspensión de funciones sin goce de haberes mientras dure el proceso penal",
+      "Traslado a una oficina administrativa con el mismo sueldo",
+      "Una multa de 5 días de haber"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "DS 1320 - Violencia Sexual"
+  },
+  {
+    "question": "¿Qué información contiene la 'Contrarreferencia' (variante 2)?",
+    "options": [
+      "Los datos personales del agresor para que la escuela lo denuncie",
+      "Acciones realizadas y recomendaciones de la instancia receptora (DNA/Salud) para proteger a la víctima en la escuela",
+      "El listado de útiles que el niño debe comprar"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "En casos de violencia sexual, ¿cuándo se puede realizar una mediación con el agresor?",
+    "options": [
+      "Siempre que la familia esté de acuerdo",
+      "Si el agresor pide perdón públicamente",
+      "NUNCA existe la opción de mediación ni arreglos extrajudiciales"
+    ],
+    "answer": 2,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "¿Quién debe acompañar a un estudiante al centro de salud en caso de emergencia médica por violencia?",
+    "options": [
+      "La máxima autoridad de la unidad educativa o el maestro tutor",
+      "El portero de la escuela",
+      "Cualquier estudiante mayor de edad"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "¿Qué es el 'Observado Definitivo' en el RDA (variante 2)?",
+    "options": [
+      "Un docente que usa anteojos permanentemente",
+      "El registro tras una Sentencia Condenatoria Ejecutoriada que determina el retiro definitivo del Magisterio",
+      "Un docente que llega tarde todos los días"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Protocolo y Registro de Rótulos RM 0864/2019"
+  },
+  {
+    "question": "¿Qué debe hacer el director si la falta cometida no constituye infracción ni delito según la DNA?",
+    "options": [
+      "Emitir una amonestación escrita al maestro para evitar situaciones similares",
+      "Realizar una fiesta para celebrar la inocencia del docente",
+      "Expulsar al estudiante por falsa denuncia"
+    ],
+    "answer": 0,
+    "category": "administrativos",
+    "difficulty": "media",
+    "fuente": "Protocolo de Prevención y Actuación"
+  },
+  {
+    "question": "¿Cuál es el objetivo principal del Protocolo de Prevención (2023)?",
+    "options": [
+      "Aumentar las horas de clase de matemáticas",
+      "Definir lineamientos para prevención, actuación y protección en casos de violencia hacia estudiantes por parte de adultos",
+      "Reglamentar el uso de uniformes escolares en Bolivia"
+    ],
+    "answer": 1,
+    "category": "administrativos",
+    "difficulty": "baja",
+    "fuente": "Protocolo de Prevención y Actuación"
+  }
+]
